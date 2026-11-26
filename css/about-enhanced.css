@@ -1,0 +1,426 @@
+/* ========================================================
+   From Canvas To Classroom - About Page Enhanced Stylesheet
+   Modern Heritage Editorial Aesthetic
+   ======================================================== */
+
+.about-hero {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 60%, #7f1d1d 100%);
+    color: #ffffff;
+    padding: 120px 0 70px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle at 15% 50%, rgba(229, 62, 62, 0.25) 0%, transparent 50%),
+                radial-gradient(circle at 85% 40%, rgba(217, 119, 6, 0.2) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.about-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fecaca;
+    padding: 6px 18px;
+    border-radius: var(--radius-full);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 1.2rem;
+    border: 1px solid rgba(254, 202, 202, 0.3);
+    backdrop-filter: blur(8px);
+}
+
+.about-hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #ffffff 40%, #fed7aa 80%, #fecaca 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-hero p {
+    font-size: 1.2rem;
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+.about-content {
+    padding: 70px 0 90px;
+    background: var(--color-bg);
+}
+
+.content-section {
+    background: #ffffff;
+    margin-bottom: 3rem;
+    padding: 3.5rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--color-border);
+    position: relative;
+    overflow: hidden;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.content-section:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+.content-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--color-primary), var(--color-gold));
+}
+
+.content-section h2 {
+    color: var(--color-dark);
+    font-size: 2.1rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    letter-spacing: -0.02em;
+}
+
+.content-section p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #475569;
+}
+
+/* Criteria List in About */
+.criteria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 1.8rem;
+}
+
+.criteria-card {
+    background: #f8fafc;
+    border: 1px solid var(--color-border);
+    padding: 20px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    transition: all var(--transition-fast);
+}
+
+.criteria-card:hover {
+    background: #ffffff;
+    border-color: #fca5a5;
+    box-shadow: var(--shadow-sm);
+    transform: translateY(-2px);
+}
+
+.criteria-card .icon {
+    font-size: 1.5rem;
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.criteria-card h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 4px;
+}
+
+.criteria-card p {
+    font-size: 0.92rem;
+    color: var(--color-muted);
+    line-height: 1.5;
+}
+
+/* Objectives Grid */
+.objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 2rem;
+}
+
+.objective-card {
+    background: #f8fafc;
+    padding: 32px 24px;
+    border-radius: var(--radius-md);
+    text-align: center;
+    transition: all var(--transition-fast);
+    border: 1px solid var(--color-border);
+    position: relative;
+}
+
+.objective-card:hover {
+    transform: translateY(-6px);
+    border-color: #fca5a5;
+    background: #ffffff;
+    box-shadow: var(--shadow-hover);
+}
+
+.objective-icon {
+    font-size: 2.8rem;
+    width: 70px;
+    height: 70px;
+    border-radius: 20px;
+    background: var(--color-primary-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.2rem;
+    transition: transform var(--transition-fast);
+}
+
+.objective-card:hover .objective-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.objective-card h3 {
+    color: var(--color-dark);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.objective-card p {
+    font-size: 0.94rem;
+    color: var(--color-muted);
+    line-height: 1.6;
+}
+
+/* Methodology Steps */
+.methodology-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.step-box {
+    background: #f8fafc;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 24px;
+    position: relative;
+    transition: all var(--transition-fast);
+}
+
+.step-box:hover {
+    background: #ffffff;
+    border-color: var(--color-gold);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-3px);
+}
+
+.step-box-num {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--color-gold-gradient);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 10px rgba(217, 119, 6, 0.35);
+}
+
+.step-box h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 8px;
+}
+
+.step-box p {
+    font-size: 0.92rem;
+    color: var(--color-muted);
+    line-height: 1.6;
+}
+
+/* Team Grid */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 2rem;
+}
+
+.team-member {
+    background: #f8fafc;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 28px 20px;
+    text-align: center;
+    transition: all var(--transition-fast);
+}
+
+.team-member:hover {
+    background: #ffffff;
+    border-color: #fca5a5;
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.member-avatar {
+    font-size: 2.8rem;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+}
+
+.team-member h4 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 6px;
+}
+
+.team-member p {
+    font-size: 0.9rem;
+    color: var(--color-muted);
+}
+
+/* Avishkar Section Highlight */
+.avishkar-box {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #ffffff !important;
+    border: 1px solid rgba(254, 215, 170, 0.2);
+}
+
+.avishkar-box h2 {
+    color: #fed7aa;
+}
+
+.avishkar-box p {
+    color: #e2e8f0;
+}
+
+.avishkar-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.avishkar-feature {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-md);
+    padding: 22px;
+    transition: all var(--transition-fast);
+}
+
+.avishkar-feature:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(254, 215, 170, 0.4);
+    transform: translateY(-3px);
+}
+
+.avishkar-feature h4 {
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.avishkar-feature p {
+    font-size: 0.9rem !important;
+    color: #cbd5e1 !important;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 90px 0 50px;
+    }
+    .about-hero h1 {
+        font-size: 2rem;
+    }
+    .about-hero p {
+        font-size: 1rem;
+    }
+    .content-section {
+        padding: 24px 18px;
+        margin-bottom: 1.5rem;
+    }
+    .content-section h2 {
+        font-size: 1.6rem;
+    }
+    .objectives-grid,
+    .methodology-steps,
+    .team-grid,
+    .avishkar-features {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .criteria-grid {
+        grid-template-columns: 1fr;
+    }
+    .avishkar-box {
+        padding: 24px 18px;
+    }
+    .mission-container {
+        padding: 2.5rem 1.5rem;
+    }
+    .mission-header h2 {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-hero h1 {
+        font-size: 1.7rem;
+    }
+    .content-section {
+        padding: 18px 14px;
+    }
+    .content-section h2 {
+        font-size: 1.4rem;
+    }
+    .about-content {
+        padding: 40px 0 60px;
+    }
+}

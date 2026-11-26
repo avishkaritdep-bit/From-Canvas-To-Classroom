@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Forms Library - From Canvas To Classroom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/library.css">
+    <link rel="stylesheet" href="css/enhanced-ui.css">
+    <link rel="stylesheet" href="css/exhibition-audio-zoom.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <h2>🎨 From Canvas To Classroom</h2>
+            </a>
+            <button class="nav-toggle" onclick="toggleMenu()" aria-label="Toggle Navigation">☰</button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="art-library.html" class="active">Art Library</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="animations.html">Animations</a></li>
+                <li><a href="artist.html">Artist</a></li>
+                <li><a href="art-store.html">Art Store</a></li>
+                <li><a href="sdg-initiatives.html">SDG & Govt</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="language" aria-label="Select Language">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="mr">मराठी</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <main style="margin-top: 72px;">
+        <section class="library-header">
+            <div class="container">
+                <div class="library-header-content">
+                    <div class="library-badge">🏛️ National Living Heritage Repository</div>
+                    <h1>20 Folk & Tribal Art Forms of India</h1>
+                    <p>Explore the complete curated encyclopedia of India's indigenous visual heritage, sacred motifs, organic pigment traditions, and community narratives.</p>
+                    
+                    <div class="search-filters-wrapper">
+                        <button class="btn btn-gold" data-open-tour style="padding: 10px 20px; font-size: 0.88rem;"><span>🏛️</span> Curated Gallery Tour</button>
+                        <div class="search-input-box">
+                            <span class="search-icon-inside">🔍</span>
+                            <input type="text" id="search" placeholder="Search by art form, state, community...">
+                        </div>
+                        <select id="region-filter" class="filter-select">
+                            <option value="">All Regions</option>
+                            <option value="gujarat">Gujarat</option>
+                            <option value="sikkim">Sikkim</option>
+                            <option value="telangana">Telangana</option>
+                            <option value="jharkhand">Jharkhand</option>
+                            <option value="karnataka">Karnataka</option>
+                            <option value="bihar">Bihar</option>
+                            <option value="kerala">Kerala</option>
+                            <option value="himachal-pradesh">Himachal Pradesh</option>
+                            <option value="maharashtra">Maharashtra</option>
+                            <option value="madhya-pradesh">Madhya Pradesh</option>
+                            <option value="andhra-pradesh">Andhra Pradesh</option>
+                            <option value="west-bengal">West Bengal</option>
+                            <option value="odisha">Odisha</option>
+                            <option value="rajasthan">Rajasthan</option>
+                            <option value="tamil-nadu">Tamil Nadu</option>
+                        </select>
+                        <select id="theme-filter" class="filter-select">
+                            <option value="">All Themes</option>
+                            <option value="spiritual">Spiritual</option>
+                            <option value="storytelling">Storytelling</option>
+                            <option value="royal">Royal</option>
+                            <option value="mythology">Mythology</option>
+                            <option value="geometric">Geometric</option>
+                            <option value="nature">Nature</option>
+                            <option value="tribal">Tribal</option>
+                            <option value="textile">Textile</option>
+                            <option value="urban">Urban</option>
+                            <option value="ritual">Ritual</option>
+                            <option value="religious">Religious</option>
+                            <option value="devotional">Devotional</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="art-grid">
+            <div class="container">
+                <div class="grid" id="art-grid">
+                    <!-- Art Form Cards -->
+                    <div class="art-card" data-region="gujarat" data-theme="spiritual">
+                        <div class="card-image">
+                            <img src="images/art_forms/pithora.jpg" alt="Pithora Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Pithora</h3>
+                            <p class="location">Gujarat • Rathwa Tribe</p>
+                            <p class="description">Sacred wall paintings featuring horses as divine messengers</p>
+                            <div class="card-tags">
+                                <span class="tag">Spiritual</span>
+                                <span class="tag">Wall Art</span>
+                            </div>
+                            <a href="art-forms/pithora.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="sikkim" data-theme="spiritual">
+                        <div class="card-image">
+                            <img src="images/art_forms/thangka.jpg" alt="Thangka Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Thangka Art</h3>
+                            <p class="location">Sikkim • Buddhist Monks</p>
+                            <p class="description">Sacred Buddhist scroll paintings with intricate details</p>
+                            <div class="card-tags">
+                                <span class="tag">Buddhist</span>
+                                <span class="tag">Scroll</span>
+                            </div>
+                            <a href="art-forms/thangka.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="telangana" data-theme="storytelling">
+                        <div class="card-image">
+                            <img src="images/art_forms/cheriyal.jpg" alt="Cheriyal Scrolls">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Cheriyal Scrolls</h3>
+                            <p class="location">Telangana • Nakashi Artists</p>
+                            <p class="description">Narrative scroll paintings depicting epic stories</p>
+                            <div class="card-tags">
+                                <span class="tag">Storytelling</span>
+                                <span class="tag">Scroll</span>
+                            </div>
+                            <a href="art-forms/cheriyal.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="jharkhand" data-theme="storytelling">
+                        <div class="card-image">
+                            <img src="images/art_forms/paitkar.jpg" alt="Paitkar Paintings">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Paitkar Paintings</h3>
+                            <p class="location">Jharkhand • Paitkar Community</p>
+                            <p class="description">Scroll paintings narrating folk tales and legends</p>
+                            <div class="card-tags">
+                                <span class="tag">Folk Tales</span>
+                                <span class="tag">Scroll</span>
+                            </div>
+                            <a href="art-forms/paitkar.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="karnataka" data-theme="royal">
+                        <div class="card-image">
+                            <img src="images/art_forms/mysore.jpg" alt="Mysore Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Mysore Art</h3>
+                            <p class="location">Karnataka • Royal Artists</p>
+                            <p class="description">Classical paintings with gold leaf and intricate details</p>
+                            <div class="card-tags">
+                                <span class="tag">Royal</span>
+                                <span class="tag">Gold Leaf</span>
+                            </div>
+                            <a href="art-forms/mysore.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="bihar" data-theme="mythology">
+                        <div class="card-image">
+                            <img src="images/art_forms/manjusha_folkart.jpeg" alt="Manjusha Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Manjusha</h3>
+                            <p class="location">Bihar • Maithil Women</p>
+                            <p class="description">Snake and bird motifs in vibrant temple art</p>
+                            <div class="card-tags">
+                                <span class="tag">Temple Art</span>
+                                <span class="tag">Mythology</span>
+                            </div>
+                            <a href="art-forms/manjusha.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="kerala" data-theme="spiritual">
+                        <div class="card-image">
+                            <img src="images/art_forms/kerala-murals.jpg" alt="Kerala Murals">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Kerala Murals</h3>
+                            <p class="location">Kerala • Temple Artists</p>
+                            <p class="description">Ancient temple wall paintings with mythological themes</p>
+                            <div class="card-tags">
+                                <span class="tag">Temple</span>
+                                <span class="tag">Mythology</span>
+                            </div>
+                            <a href="art-forms/kerala-murals.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="karnataka" data-theme="geometric">
+                        <div class="card-image">
+                            <img src="images/art_forms/chittara.jpg" alt="Chittara Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Chittara Art</h3>
+                            <p class="location">Karnataka • Deevaru Community</p>
+                            <p class="description">Geometric patterns and nature motifs on walls</p>
+                            <div class="card-tags">
+                                <span class="tag">Geometric</span>
+                                <span class="tag">Nature</span>
+                            </div>
+                            <a href="art-forms/chittara.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="himachal-pradesh" data-theme="nature">
+                        <div class="card-image">
+                            <img src="images/art_forms/pahari.jpg" alt="Pahari Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Pahari</h3>
+                            <p class="location">Himachal Pradesh & J&K • Hill Communities</p>
+                            <p class="description">Mountain-inspired miniature paintings</p>
+                            <div class="card-tags">
+                                <span class="tag">Miniature</span>
+                                <span class="tag">Mountains</span>
+                            </div>
+                            <a href="art-forms/pahari.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="himachal-pradesh" data-theme="nature">
+                        <div class="card-image">
+                            <img src="images/art_forms/kangra.jpg" alt="Kangra Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Kangra</h3>
+                            <p class="location">Himachal Pradesh • Kangra Ateliers</p>
+                            <p class="description">Delicate floral borders and romantic themes</p>
+                            <div class="card-tags">
+                                <span class="tag">Floral</span>
+                                <span class="tag">Romance</span>
+                            </div>
+                            <a href="art-forms/kangra.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="maharashtra" data-theme="tribal">
+                        <div class="card-image">
+                            <img src="images/art_forms/warli_folkart.jpeg" alt="Warli Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Warli</h3>
+                            <p class="location">Maharashtra • Warli Tribe</p>
+                            <p class="description">Simple geometric figures depicting daily life</p>
+                            <div class="card-tags">
+                                <span class="tag">Tribal</span>
+                                <span class="tag">Geometric</span>
+                            </div>
+                            <a href="art-forms/warli.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="madhya-pradesh" data-theme="nature">
+                        <div class="card-image">
+                            <img src="images/art_forms/Gond_folkart.jpeg" alt="Gond Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Gond</h3>
+                            <p class="location">Madhya Pradesh • Gond Tribe</p>
+                            <p class="description">Intricate patterns inspired by nature and folklore</p>
+                            <div class="card-tags">
+                                <span class="tag">Tribal</span>
+                                <span class="tag">Nature</span>
+                            </div>
+                            <a href="art-forms/gond.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="andhra-pradesh" data-theme="textile">
+                        <div class="card-image">
+                            <img src="images/art_forms/kalamkari_folkart.jpeg" alt="Kalamkari Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Kalamkari</h3>
+                            <p class="location">Andhra Pradesh • Textile Artists</p>
+                            <p class="description">Hand-painted textiles with mythological stories</p>
+                            <div class="card-tags">
+                                <span class="tag">Textile</span>
+                                <span class="tag">Mythology</span>
+                            </div>
+                            <a href="art-forms/kalamkari.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="west-bengal" data-theme="urban">
+                        <div class="card-image">
+                            <img src="images/art_forms/Kalighat-folkart.jpeg" alt="Kalighat Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Kalighat</h3>
+                            <p class="location">West Bengal • Urban Artists</p>
+                            <p class="description">Bold paintings depicting social and religious themes</p>
+                            <div class="card-tags">
+                                <span class="tag">Urban</span>
+                                <span class="tag">Social</span>
+                            </div>
+                            <a href="art-forms/kalighat.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="bihar" data-theme="ritual">
+                        <div class="card-image">
+                            <img src="images/art_forms/Madhubani-folkart.jpeg" alt="Madhubani Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Madhubani</h3>
+                            <p class="location">Bihar • Mithila Women</p>
+                            <p class="description">Colorful paintings with nature and mythology themes</p>
+                            <div class="card-tags">
+                                <span class="tag">Ritual</span>
+                                <span class="tag">Nature</span>
+                            </div>
+                            <a href="art-forms/madhubani.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="odisha" data-theme="religious">
+                        <div class="card-image">
+                            <img src="images/art_forms/Pattachitra_folkart.jpeg" alt="Pattachitra Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Pattachitra</h3>
+                            <p class="location">Odisha • Chitrakars</p>
+                            <p class="description">Traditional cloth paintings with Jagannath themes</p>
+                            <div class="card-tags">
+                                <span class="tag">Religious</span>
+                                <span class="tag">Cloth</span>
+                            </div>
+                            <a href="art-forms/pattachitra.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="rajasthan" data-theme="storytelling">
+                        <div class="card-image">
+                            <img src="images/art_forms/phad.jpg" alt="Phad Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Phad</h3>
+                            <p class="location">Rajasthan • Bhopa Community</p>
+                            <p class="description">Large scroll paintings narrating heroic tales</p>
+                            <div class="card-tags">
+                                <span class="tag">Storytelling</span>
+                                <span class="tag">Heroic</span>
+                            </div>
+                            <a href="art-forms/phad.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="rajasthan" data-theme="devotional">
+                        <div class="card-image">
+                            <img src="images/art_forms/pichwai_folkart.jpeg" alt="Pichwai Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Pichwai</h3>
+                            <p class="location">Rajasthan • Temple Artists</p>
+                            <p class="description">Devotional paintings depicting Lord Krishna</p>
+                            <div class="card-tags">
+                                <span class="tag">Devotional</span>
+                                <span class="tag">Krishna</span>
+                            </div>
+                            <a href="art-forms/pichwai.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="tamil-nadu" data-theme="royal">
+                        <div class="card-image">
+                            <img src="images/art_forms/tanjore.jpg" alt="Tanjore Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Tanjore</h3>
+                            <p class="location">Tamil Nadu • Court Artists</p>
+                            <p class="description">Rich paintings with gold foil and precious stones</p>
+                            <div class="card-tags">
+                                <span class="tag">Royal</span>
+                                <span class="tag">Gold Foil</span>
+                            </div>
+                            <a href="art-forms/tanjore.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="art-card" data-region="odisha" data-theme="tribal">
+                        <div class="card-image">
+                            <img src="images/art_forms/saura_folkart.jpeg" alt="Saura Art">
+                            <div class="card-overlay">
+                                <button class="preview-btn">Quick Preview</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Saura</h3>
+                            <p class="location">Odisha • Saura Tribe</p>
+                            <p class="description">Ritualistic wall paintings with tribal motifs</p>
+                            <div class="card-tags">
+                                <span class="tag">Tribal</span>
+                                <span class="tag">Ritual</span>
+                            </div>
+                            <a href="art-forms/saura.html" class="learn-more">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🎨 From Canvas To Classroom</h3>
+                    <p>A flagship Avishkar Research & Innovation initiative dedicated to preserving, digitizing, and democratizing India's folk and tribal art forms for global classrooms and collectors.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Learning Hub</h4>
+                    <ul>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="art-library.html">Art Library (20 Forms)</a></li>
+                        <li><a href="tutorials.html">Drawing Tutorials</a></li>
+                        <li><a href="animations.html">Animated Stories</a></li>
+                        <li><a href="map.html">Interactive Map</a></li>
+                    <li><a href="sdg-initiatives.html">SDG & Govt Initiatives</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Artisan Network</h4>
+                    <ul>
+                        <li><a href="artist.html">Fair-Trade Marketplace</a></li>
+                        <li><a href="artist.html">Meet Master Artists</a></li>
+                        <li><a href="artist.html">Sell Your Art</a></li>
+                        <li><a href="symbols.html">Indigenous Symbol Library</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>National Affiliations</h4>
+                    <div class="quick-links-grid">
+                        <a href="#" class="quick-link-item" onclick="openModal('ministry')">
+                            <div class="link-logo ministry-logo">🏛️</div>
+                            <span>Ministry of Culture</span>
+                        </a>
+                        <a href="#" class="quick-link-item" onclick="openModal('unesco')">
+                            <div class="link-logo unesco-logo">🌍</div>
+                            <span>UNESCO Living Heritage</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024–2026 From Canvas To Classroom. All rights reserved. | Avishkar Research Initiative</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick Links Modals -->
+    <div id="ministry-modal" class="link-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('ministry')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-logo ministry-logo">🏛️</div>
+                <h3>Ministry of Culture, Government of India</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>Official national body for culture, arts preservation, promotion, and policy in India</strong></p>
+                <p>The Ministry of Culture is responsible for preservation and promotion of art and culture in the country. It covers areas like heritage conservation, cultural education, performing arts, and creative sectors development.</p>
+                <ul>
+                    <li>Heritage and monument preservation</li>
+                    <li>Cultural policy formulation</li>
+                    <li>Arts and crafts promotion</li>
+                    <li>Cultural education initiatives</li>
+                </ul>
+                <a href="https://culture.gov.in/" target="_blank" class="external-link">Visit Official Website →</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="unesco-modal" class="link-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('unesco')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-logo unesco-logo">🌍</div>
+                <h3>UNESCO – Culture Section</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>Global United Nations organization promoting culture, heritage safeguarding, and creative sectors worldwide</strong></p>
+                <p>UNESCO works to protect and promote cultural diversity, safeguard heritage sites, and support creative industries globally through international cooperation and policy development.</p>
+                <ul>
+                    <li>World Heritage Site protection</li>
+                    <li>Cultural diversity promotion</li>
+                    <li>Creative economy development</li>
+                    <li>International cultural cooperation</li>
+                </ul>
+                <a href="https://www.unesco.org/en/culture" target="_blank" class="external-link">Visit UNESCO Culture →</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="heritage-modal" class="link-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('heritage')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-logo heritage-logo">🎭</div>
+                <h3>UNESCO Intangible Cultural Heritage</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>Dedicated UNESCO portal focused on safeguarding living cultural practices and arts expressions</strong></p>
+                <p>This section focuses on protecting traditional knowledge, oral traditions, performing arts, social practices, and craftsmanship that communities recognize as part of their cultural heritage.</p>
+                <ul>
+                    <li>Traditional arts and crafts</li>
+                    <li>Oral traditions and expressions</li>
+                    <li>Performing arts preservation</li>
+                    <li>Social practices and rituals</li>
+                </ul>
+                <a href="https://www.unesco.org/en/intangible-cultural-heritage" target="_blank" class="external-link">Visit Heritage Portal →</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/library.js"></script>
+    <script src="js/exhibition-audio-zoom.js"></script>
+    <script>
+        function openModal(type) {
+            document.getElementById(type + '-modal').style.display = 'flex';
+        }
+        
+        function closeModal(type) {
+            document.getElementById(type + '-modal').style.display = 'none';
+        }
+        
+        window.onclick = function(event) {
+            if (event.target.classList.contains('link-modal')) {
+                event.target.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>

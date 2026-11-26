@@ -1,0 +1,147 @@
+/* Individual Art Form Page Styles */
+.art-hero {
+    background: linear-gradient(135deg, #8B4513, #D2691E);
+    color: white;
+    padding: 2rem 0;
+}
+
+.breadcrumb {
+    margin-bottom: 1rem;
+    opacity: 0.8;
+}
+
+.breadcrumb a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+.art-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.art-location {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    opacity: 0.9;
+}
+
+.art-tagline {
+    font-style: italic;
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+.art-content {
+    padding: 3rem 0;
+    background: #faf8f5;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+}
+
+.section {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+    color: #8B4513;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.motifs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.motif-card {
+    text-align: center;
+    padding: 1rem;
+    background: #FFF8DC;
+    border-radius: 10px;
+    border: 2px solid #FFE4B5;
+}
+
+.motif-icon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.motif-card h4 {
+    color: #8B4513;
+    margin-bottom: 0.5rem;
+}
+
+.sidebar > div {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.sidebar h3 {
+    color: #8B4513;
+    margin-bottom: 1rem;
+}
+
+.video-placeholder {
+    background: #f0f0f0;
+    height: 200px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.video-placeholder:hover {
+    background: #e0e0e0;
+}
+
+.play-button {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.download-btn {
+    display: block;
+    background: #FF6B35;
+    color: white;
+    text-decoration: none;
+    padding: 0.75rem;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+.download-btn:hover {
+    background: #E55A2B;
+}
+
+@media (max-width: 768px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .art-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .motifs-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}

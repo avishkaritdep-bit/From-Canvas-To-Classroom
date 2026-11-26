@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Hub & Marketplace - From Canvas To Classroom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/artist.css">
+    <link rel="stylesheet" href="css/exhibition-audio-zoom.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <h2>🎨 From Canvas To Classroom</h2>
+            </a>
+            <button class="nav-toggle" onclick="toggleMenu()" aria-label="Toggle Navigation">☰</button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="art-library.html">Art Library</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="animations.html">Animations</a></li>
+                <li><a href="artist.html" class="active">Artist</a></li>
+                <li><a href="art-store.html">Art Store</a></li>
+                <li><a href="sdg-initiatives.html">SDG & Govt</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="language" aria-label="Select Language">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="mr">मराठी</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main style="margin-top: 72px;">
+        <!-- Hero Header -->
+        <header class="artist-hero-header">
+            <div class="container">
+                <div class="artist-header-content">
+                    <span class="artist-badge-pill">✨ Indigenous Artisan Community Platform</span>
+                    <h1>Traditional Artist Hub & Marketplace</h1>
+                    <p>Connecting authentic rural, tribal, and folk master artisans of India directly with art lovers, cultural collectors, and global patrons.</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Inside 6 Sub-Tabs Bar -->
+        <nav class="artist-nav-tabs-wrapper" aria-label="Artist Section Navigation">
+            <div class="container">
+                <ul class="artist-nav-tabs" role="tablist">
+                    <li>
+                        <button class="artist-tab-btn active" data-tab="marketplace" role="tab" aria-selected="true">
+                            <span class="tab-icon">🛍️</span> 1. Marketplace
+                        </button>
+                    </li>
+                    <li>
+                        <button class="artist-tab-btn" data-tab="explore" role="tab" aria-selected="false">
+                            <span class="tab-icon">🎨</span> 2. Explore Paintings
+                        </button>
+                    </li>
+                    <li>
+                        <button class="artist-tab-btn" data-tab="artists" role="tab" aria-selected="false">
+                            <span class="tab-icon">👩‍🎨</span> 3. Meet the Artist
+                        </button>
+                    </li>
+                    <li>
+                        <button class="artist-tab-btn" data-tab="sell" role="tab" aria-selected="false">
+                            <span class="tab-icon">🖌️</span> 4. Sell your Art
+                        </button>
+                    </li>
+                    <li>
+                        <button class="artist-tab-btn" data-tab="buy" role="tab" aria-selected="false">
+                            <span class="tab-icon">🛒</span> 5. Buy Artwork
+                        </button>
+                    </li>
+                    <li>
+                        <button class="artist-tab-btn" data-tab="dashboard" role="tab" aria-selected="false">
+                            <span class="tab-icon">📊</span> 6. Artist Dashboard
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- ========================================================
+             TAB 1: Marketplace (Introduction & Featured Art)
+             ======================================================== -->
+        <section id="marketplace" class="artist-tab-pane active" role="tabpanel">
+            <div class="container">
+                <!-- Banner: Every Painting Tells a Story -->
+                <div class="marketplace-banner">
+                    <div class="banner-text">
+                        <span class="banner-eyebrow">Indigenous Heritage Initiative</span>
+                        <h2 class="banner-title">Every Painting Tells a <span>Story</span></h2>
+                        <p class="banner-desc">
+                            In rural India, art is not mere decoration—it is a sacred chant, a celebration of harvest, and an unbroken oral tradition passed down through ancestral mothers and fathers. Our fair-trade platform empowers rural indigenous artisans to showcase their masterpiece paintings directly to the world.
+                        </p>
+                        <div class="banner-cta-group">
+                            <button class="btn-primary-art" data-switch-tab="explore">
+                                <span>🎨</span> Explore Paintings
+                            </button>
+                            <button class="btn-secondary-art" data-switch-tab="sell">
+                                <span>👩‍🎨</span> Become an Artist
+                            </button>
+                            <button class="btn-secondary-art" data-open-tour style="background: linear-gradient(135deg, #b7791f, #d69e2e); color: white; border: none; font-weight: 600;">
+                                <span>🏛️</span> Curated Gallery Tour (Ambient Audio)
+                            </button>
+                        </div>
+                    </div>
+                    <div class="banner-visual">
+                        <div class="banner-visual-card">
+                            <img src="images/thumbnails/manjusha_folkart.jpeg" alt="Manjusha Art Feature">
+                            <div class="banner-visual-caption">Manjusha • Bihar</div>
+                        </div>
+                        <div class="banner-visual-card">
+                            <img src="images/thumbnails/warli_folkart.jpeg" alt="Warli Art Feature">
+                            <div class="banner-visual-caption">Warli • Maharashtra</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Artworks Section -->
+                <div class="artist-section-heading-box">
+                    <h3 class="artist-section-title">✨ Featured Artworks</h3>
+                    <p class="artist-section-subtitle">Hand-picked authentic masterpieces directly from verified tribal and folk artists</p>
+                </div>
+
+                <div class="featured-art-grid">
+                    <!-- Artwork 1: Manjusha -->
+                    <div class="art-product-card" data-title="Bihula Bisahari Snake Legend Scroll" data-artist="Sunita Kumari" data-form="Manjusha" data-state="Bihar" data-price="4500" data-desc="Sacred scroll painting of Angika folk lore. Painted on handspun cotton silk using organic pigments of green, red, and yellow depicting the divine serpent goddess." data-img="images/thumbnails/manjusha_folkart.jpeg">
+                        <div class="art-product-thumb">
+                            <img src="images/thumbnails/manjusha_folkart.jpeg" alt="Manjusha Art">
+                            <span class="art-badge-form">Manjusha</span>
+                            <span class="art-badge-state">Bihar</span>
+                        </div>
+                        <div class="art-product-body">
+                            <h4 class="art-product-title"><span class="vocab-audio-tag" data-word="bihula">Bihula 🔊</span> Snake Legend Scroll</h4>
+                            <p class="art-product-artist">By Sunita Kumari <span class="verified-check">✓</span></p>
+                            <div class="art-product-footer">
+                                <div class="art-product-price">
+                                    <small>Fair Trade Price</small>
+                                    ₹ 4,500
+                                </div>
+                                <div style="display:flex; gap:6px;">
+                                    <button class="art-action-btn-sm" data-open-zoom="manjusha" style="background:#edf2f7; color:#2d3748; border:1px solid #cbd5e0;">🔍 Zoom</button>
+                                    <button class="art-action-btn-sm btn-prefill-buy" data-painting-title="Bihula Bisahari Snake Legend Scroll" data-painting-price="4500" data-painting-form="Manjusha">Buy Enquiry</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Artwork 2: Warli -->
+                    <div class="art-product-card" data-title="Tarpa Dance & Harvest Harmony" data-artist="Ramesh Vartha" data-form="Warli" data-state="Maharashtra" data-price="3800" data-desc="Authentic ritualistic Warli circle dance painting on natural mud cow-dung wash board using pure rice paste and bamboo twig stylus." data-img="images/thumbnails/warli_folkart.jpeg">
+                        <div class="art-product-thumb">
+                            <img src="images/thumbnails/warli_folkart.jpeg" alt="Warli Art">
+                            <span class="art-badge-form">Warli</span>
+                            <span class="art-badge-state">Maharashtra</span>
+                        </div>
+                        <div class="art-product-body">
+                            <h4 class="art-product-title"><span class="vocab-audio-tag" data-word="tarpa">Tarpa 🔊</span> Dance & Harvest Harmony</h4>
+                            <p class="art-product-artist">By Ramesh Vartha <span class="verified-check">✓</span></p>
+                            <div class="art-product-footer">
+                                <div class="art-product-price">
+                                    <small>Fair Trade Price</small>
+                                    ₹ 3,800
+                                </div>
+                                <div style="display:flex; gap:6px;">
+                                    <button class="art-action-btn-sm" data-open-zoom="warli" style="background:#edf2f7; color:#2d3748; border:1px solid #cbd5e0;">🔍 Zoom</button>
+                                    <button class="art-action-btn-sm btn-prefill-buy" data-painting-title="Tarpa Dance & Harvest Harmony" data-painting-price="3800" data-painting-form="Warli">Buy Enquiry</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Artwork 3: Pattachitra -->
+                    <div class="art-product-card" data-title="Tree of Life & Birds of Heaven" data-artist="Rabindra Maharana" data-form="Pattachitra" data-state="Odisha" data-price="6200" data-desc="Intricate cloth scroll prepared with tamarind seed gum and chalk paste, painted with powdered sea conch shell and mineral stone colors." data-img="images/thumbnails/Pattachitra_folkart.jpeg">
+                        <div class="art-product-thumb">
+                            <img src="images/thumbnails/Pattachitra_folkart.jpeg" alt="Pattachitra Art">
+                            <span class="art-badge-form">Pattachitra</span>
+                            <span class="art-badge-state">Odisha</span>
+                        </div>
+                        <div class="art-product-body">
+                            <h4 class="art-product-title"><span class="vocab-audio-tag" data-word="pattachitra">Pattachitra 🔊</span> Tree of Life</h4>
+                            <p class="art-product-artist">By Rabindra Maharana <span class="verified-check">✓</span></p>
+                            <div class="art-product-footer">
+                                <div class="art-product-price">
+                                    <small>Fair Trade Price</small>
+                                    ₹ 6,200
+                                </div>
+                                <div style="display:flex; gap:6px;">
+                                    <button class="art-action-btn-sm" data-open-zoom="pattachitra" style="background:#edf2f7; color:#2d3748; border:1px solid #cbd5e0;">🔍 Zoom</button>
+                                    <button class="art-action-btn-sm btn-prefill-buy" data-painting-title="Tree of Life & Birds of Heaven" data-painting-price="6200" data-painting-form="Pattachitra">Buy Enquiry</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Artwork 4: Pichwai -->
+                    <div class="art-product-card" data-title="Kamal Kunj & Shreenathji Leela" data-artist="Mohanlal Sharma" data-form="Pichwai" data-state="Rajasthan" data-price="8500" data-desc="Gold foil and natural stone pigment devotional painting on unbleached starched cotton cloth from the temple town of Nathdwara." data-img="images/thumbnails/pichwai_folkart.jpeg">
+                        <div class="art-product-thumb">
+                            <img src="images/thumbnails/pichwai_folkart.jpeg" alt="Pichwai Art">
+                            <span class="art-badge-form">Pichwai</span>
+                            <span class="art-badge-state">Rajasthan</span>
+                        </div>
+                        <div class="art-product-body">
+                            <h4 class="art-product-title"><span class="vocab-audio-tag" data-word="pichwai">Pichwai 🔊</span> Kamal Kunj & Shreenathji</h4>
+                            <p class="art-product-artist">By Mohanlal Sharma <span class="verified-check">✓</span></p>
+                            <div class="art-product-footer">
+                                <div class="art-product-price">
+                                    <small>Fair Trade Price</small>
+                                    ₹ 8,500
+                                </div>
+                                <div style="display:flex; gap:6px;">
+                                    <button class="art-action-btn-sm" data-open-zoom="pichwai" style="background:#edf2f7; color:#2d3748; border:1px solid #cbd5e0;">🔍 Zoom</button>
+                                    <button class="art-action-btn-sm btn-prefill-buy" data-painting-title="Kamal Kunj & Shreenathji Leela" data-painting-price="8500" data-painting-form="Pichwai">Buy Enquiry</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Traditional Artists Section -->
+                <div class="artist-section-heading-box">
+                    <h3 class="artist-section-title">👩‍🎨 Featured Traditional Artists</h3>
+                    <p class="artist-section-subtitle">Meet the custodians of ancient Indian creative heritage</p>
+                </div>
+
+                <div class="featured-artists-grid">
+                    <!-- Artist 1 -->
+                    <div class="artist-featured-card">
+                        <div class="artist-card-header">
+                            <div class="artist-avatar">SK</div>
+                            <div class="artist-name-group">
+                                <h3>Sunita Kumari</h3>
+                                <div class="artist-location-tag">📍 Bhagalpur, Bihar</div>
+                                <span class="artist-spec-badge">Manjusha Art Master</span>
+                            </div>
+                        </div>
+                        <p class="artist-journey-snippet">
+                            Carrying forward a 5-generation lineage of Angika women artists. Sunita creates ritualistic scroll paintings celebrating nature and Bihula's devotion using natural plant extracts.
+                        </p>
+                        <div class="artist-mini-gallery">
+                            <img src="images/thumbnails/manjusha_folkart.jpeg" alt="Sample Work">
+                            <img src="images/art_forms/manjusha.jpg" alt="Sample Work">
+                        </div>
+                        <button class="btn-secondary-art" data-switch-tab="artists" style="width: 100%; justify-content: center;">View Full Profile & Collection →</button>
+                    </div>
+
+                    <!-- Artist 2 -->
+                    <div class="artist-featured-card">
+                        <div class="artist-card-header">
+                            <div class="artist-avatar" style="background: linear-gradient(135deg, #319795, #2b6cb0);">RV</div>
+                            <div class="artist-name-group">
+                                <h3>Ramesh Vartha</h3>
+                                <div class="artist-location-tag">📍 Palghar, Maharashtra</div>
+                                <span class="artist-spec-badge" style="background:#e6fffa; color:#234e52;">Warli Tribal Elder</span>
+                            </div>
+                        </div>
+                        <p class="artist-journey-snippet">
+                            Ramesh paints the collective songs and harvest dances of the Warli tribe. He leads community painting circles and advocates for tribal youth cultural preservation.
+                        </p>
+                        <div class="artist-mini-gallery">
+                            <img src="images/thumbnails/warli_folkart.jpeg" alt="Sample Work">
+                            <img src="images/art_forms/warli.jpg" alt="Sample Work">
+                        </div>
+                        <button class="btn-secondary-art" data-switch-tab="artists" style="width: 100%; justify-content: center;">View Full Profile & Collection →</button>
+                    </div>
+
+                    <!-- Artist 3 -->
+                    <div class="artist-featured-card">
+                        <div class="artist-card-header">
+                            <div class="artist-avatar" style="background: linear-gradient(135deg, #805ad5, #d53f8c);">RM</div>
+                            <div class="artist-name-group">
+                                <h3>Rabindra Maharana</h3>
+                                <div class="artist-location-tag">📍 Raghurajpur, Odisha</div>
+                                <span class="artist-spec-badge" style="background:#faf5ff; color:#553c9e;">Pattachitra Chitrakar</span>
+                            </div>
+                        </div>
+                        <p class="artist-journey-snippet">
+                            Awarded National Heritage Artisan recognition. Specializes in multi-layered narrative cloth scrolls with 100% natural organic mineral colors ground in conch shells.
+                        </p>
+                        <div class="artist-mini-gallery">
+                            <img src="images/thumbnails/Pattachitra_folkart.jpeg" alt="Sample Work">
+                            <img src="images/art_forms/pattachitra.jpg" alt="Sample Work">
+                        </div>
+                        <button class="btn-secondary-art" data-switch-tab="artists" style="width: 100%; justify-content: center;">View Full Profile & Collection →</button>
+                    </div>
+                </div>
+
+                <!-- Our Mission Section -->
+                <div class="mission-container">
+                    <div class="mission-header">
+                        <h2>🌿 Our Mission</h2>
+                        <p>Preserving living traditions by ensuring cultural dignity, zero exploitation, and direct economic empowerment for tribal creators.</p>
+                    </div>
+                    <div class="mission-grid">
+                        <div class="mission-item">
+                            <div class="mission-icon">🛡️</div>
+                            <h4>100% Direct Remuneration</h4>
+                            <p>Every rupee paid goes straight to the tribal artisan family. No middlemen markups or third-party commercial cuts.</p>
+                        </div>
+                        <div class="mission-item">
+                            <div class="mission-icon">📜</div>
+                            <h4>GI & Provenance Verified</h4>
+                            <p>Every artwork is registered with its authentic origin, traditional raw materials, tribal community, and artist signature certificate.</p>
+                        </div>
+                        <div class="mission-item">
+                            <div class="mission-icon">🌱</div>
+                            <h4>Eco-Friendly & Natural</h4>
+                            <p>Supporting sustainable practices using vegetable dyes, soot, rice flour, crushed stones, and handmade cotton-silk papers.</p>
+                        </div>
+                        <div class="mission-item">
+                            <div class="mission-icon">🌍</div>
+                            <h4>Living Heritage Preservation</h4>
+                            <p>Documenting stories, mythologies, and song verses so rare art forms like Manjusha and Paitkar thrive for future generations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             TAB 2: Explore Paintings (Search & View Artwork)
+             ======================================================== -->
+        <section id="explore" class="artist-tab-pane" role="tabpanel">
+            <div class="container">
+                <div class="artist-section-heading-box">
+                    <h3 class="artist-section-title">🎨 Explore Indigenous Paintings</h3>
+                    <p class="artist-section-subtitle">Search, filter, and discover unique handmade paintings across 20+ tribal traditions of India</p>
+                </div>
+
+                <!-- Search and Filters Box -->
+                <div class="explore-controls-box">
+                    <div class="explore-search-bar">
+                        <span class="explore-search-icon">🔍</span>
+                        <input type="text" id="explore-search" placeholder="Search by painting title, artist name, art form, or state...">
+                    </div>
+                    <div class="explore-filters-row">
+                        <!-- Art Form Filter -->
+                        <select id="filter-artform" class="explore-filter-select">
+                            <option value="">All Art Forms</option>
+                            <option value="manjusha">Manjusha</option>
+                            <option value="warli">Warli</option>
+                            <option value="pattachitra">Pattachitra</option>
+                            <option value="pichwai">Pichwai</option>
+                            <option value="saura">Saura</option>
+                            <option value="madhubani">Madhubani</option>
+                            <option value="gond">Gond</option>
+                            <option value="kalamkari">Kalamkari</option>
+                            <option value="kalighat">Kalighat</option>
+                            <option value="pithora">Pithora</option>
+                        </select>
+
+                        <!-- State Filter -->
+                        <select id="filter-state" class="explore-filter-select">
+                            <option value="">All States</option>
+                            <option value="bihar">Bihar</option>
+                            <option value="maharashtra">Maharashtra</option>
+                            <option value="odisha">Odisha</option>
+                            <option value="rajasthan">Rajasthan</option>
+                            <option value="madhya pradesh">Madhya Pradesh</option>
+                            <option value="andhra pradesh">Andhra Pradesh</option>
+                            <option value="west bengal">West Bengal</option>
+                            <option value="gujarat">Gujarat</option>
+                        </select>
+
+                        <!-- Price Range Filter -->
+                        <select id="filter-price" class="explore-filter-select">
+                            <option value="">All Price Ranges</option>
+                            <option value="under-3000">Under ₹ 3,000</option>
+                            <option value="3000-5000">₹ 3,000 - ₹ 5,000</option>
+                            <option value="5000-8000">₹ 5,000 - ₹ 8,000</option>
+                            <option value="above-8000">Above ₹ 8,000</option>
+                        </select>
+
+                        <!-- Sorting -->
+                        <select id="filter-sort" class="explore-filter-select">
+                            <option value="featured">Sort: Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="title">Title: A to Z</option>
+                        </select>
+
+                        <div id="explore-results-count" class="explore-results-count">Showing 10 artworks</div>
+                    </div>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div id="explore-gallery-grid" class="explore-gallery-grid">
+                    <!-- Item 1: Manjusha -->
+                    <div class="explore-card" data-title="Bihula Bisahari Tale - Sacred Snake Scroll" data-artist="Sunita Kumari" data-form="manjusha" data-state="bihar" data-price="4500" data-desc="Traditional Angika scroll depicting the folklore of Bihula and the five serpent daughters of Shiva. Done with bamboo sticks on handmade paper using natural green, pink, and yellow." data-img="images/thumbnails/manjusha_folkart.jpeg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/thumbnails/manjusha_folkart.jpeg" alt="Manjusha Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Manjusha</span>
+                                <span class="explore-tag state">Bihar</span>
+                            </div>
+                            <h4 class="explore-card-title">Bihula Bisahari Tale - Sacred Snake Scroll</h4>
+                            <p class="explore-card-artist">By Sunita Kumari <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 4,500</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Bihula Bisahari Tale - Sacred Snake Scroll" data-painting-price="4500" data-painting-form="Manjusha">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Warli -->
+                    <div class="explore-card" data-title="Circle of Life Tarpa Dance" data-artist="Ramesh Vartha" data-form="warli" data-state="maharashtra" data-price="3800" data-desc="Sacred circular dance celebrating the harvest and nature spirits. Hand-painted on cow-dung mud background with ground rice flour and natural gum binder." data-img="images/thumbnails/warli_folkart.jpeg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/thumbnails/warli_folkart.jpeg" alt="Warli Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Warli</span>
+                                <span class="explore-tag state">Maharashtra</span>
+                            </div>
+                            <h4 class="explore-card-title">Circle of Life Tarpa Dance</h4>
+                            <p class="explore-card-artist">By Ramesh Vartha <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 3,800</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Circle of Life Tarpa Dance" data-painting-price="3800" data-painting-form="Warli">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Pattachitra -->
+                    <div class="explore-card" data-title="Tree of Eternity & Forest Dwellers" data-artist="Rabindra Maharana" data-form="pattachitra" data-state="odisha" data-price="6200" data-desc="Cloth scroll prepared by applying tamarind gum and powdered soft clay on tussar silk. Detailed fine-line ink work made using mouse hair brushes." data-img="images/thumbnails/Pattachitra_folkart.jpeg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/thumbnails/Pattachitra_folkart.jpeg" alt="Pattachitra Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Pattachitra</span>
+                                <span class="explore-tag state">Odisha</span>
+                            </div>
+                            <h4 class="explore-card-title">Tree of Eternity & Forest Dwellers</h4>
+                            <p class="explore-card-artist">By Rabindra Maharana <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 6,200</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Tree of Eternity & Forest Dwellers" data-painting-price="6200" data-painting-form="Pattachitra">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Pichwai -->
+                    <div class="explore-card" data-title="Lotus Grove of Shreenathji" data-artist="Mohanlal Sharma" data-form="pichwai" data-state="rajasthan" data-price="8500" data-desc="Intricate Krishna temple backdrop painting from Nathdwara. Painted with crushed lapis lazuli, natural indigo, and real 22k gold leaf accents." data-img="images/thumbnails/pichwai_folkart.jpeg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/thumbnails/pichwai_folkart.jpeg" alt="Pichwai Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Pichwai</span>
+                                <span class="explore-tag state">Rajasthan</span>
+                            </div>
+                            <h4 class="explore-card-title">Lotus Grove of Shreenathji</h4>
+                            <p class="explore-card-artist">By Mohanlal Sharma <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 8,500</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Lotus Grove of Shreenathji" data-painting-price="8500" data-painting-form="Pichwai">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Saura -->
+                    <div class="explore-card" data-title="Idital Ancestor Tree & Village Procession" data-artist="Laxman Sabar" data-form="saura" data-state="odisha" data-price="3200" data-desc="Sacred Idital wall art of the Saura tribe depicting horses, birds, and village rites. Natural rice paste painted over red ochre geru wash." data-img="images/thumbnails/saura_folkart.jpeg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/thumbnails/saura_folkart.jpeg" alt="Saura Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Saura</span>
+                                <span class="explore-tag state">Odisha</span>
+                            </div>
+                            <h4 class="explore-card-title">Idital Ancestor Tree & Village Procession</h4>
+                            <p class="explore-card-artist">By Laxman Sabar <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 3,200</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Idital Ancestor Tree & Village Procession" data-painting-price="3200" data-painting-form="Saura">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 6: Madhubani -->
+                    <div class="explore-card" data-title="Kohbar of Fertility & Mithila Fish" data-artist="Sita Devi" data-form="madhubani" data-state="bihar" data-price="5400" data-desc="Auspicious nuptial painting featuring traditional Mithila motifs: lotus, fish, and turtles symbolizing purity and fertility. Painted with fine bamboo nibs." data-img="images/art_forms/madhubani.jpg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/art_forms/madhubani.jpg" alt="Madhubani Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Madhubani</span>
+                                <span class="explore-tag state">Bihar</span>
+                            </div>
+                            <h4 class="explore-card-title">Kohbar of Fertility & Mithila Fish</h4>
+                            <p class="explore-card-artist">By Sita Devi <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 5,400</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Kohbar of Fertility & Mithila Fish" data-painting-price="5400" data-painting-form="Madhubani">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 7: Gond -->
+                    <div class="explore-card" data-title="Spiritual Mahua Tree & Forest Animals" data-artist="Bhajju Shyam" data-form="gond" data-state="madhya pradesh" data-price="4900" data-desc="Pardhan Gond tribal painting depicting the spirit of the Mahua tree. Filled with rhythmic dots and fine parallel line patterns in vibrant ochre and indigo." data-img="images/art_forms/gond.jpg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/art_forms/gond.jpg" alt="Gond Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Gond</span>
+                                <span class="explore-tag state">Madhya Pradesh</span>
+                            </div>
+                            <h4 class="explore-card-title">Spiritual Mahua Tree & Forest Animals</h4>
+                            <p class="explore-card-artist">By Bhajju Shyam <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 4,900</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Spiritual Mahua Tree & Forest Animals" data-painting-price="4900" data-painting-form="Gond">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 8: Kalamkari -->
+                    <div class="explore-card" data-title="Tree of Life Floral Kalam Textile" data-artist="K. Gurappa" data-form="kalamkari" data-state="andhra pradesh" data-price="5800" data-desc="Free-hand kalam (bamboo pen) painting on organic hand-spun cotton. Dyed in natural myrobalan alum mordants and boiled vegetable extracts." data-img="images/art_forms/kalamkari.jpg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/art_forms/kalamkari.jpg" alt="Kalamkari Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Kalamkari</span>
+                                <span class="explore-tag state">Andhra Pradesh</span>
+                            </div>
+                            <h4 class="explore-card-title">Tree of Life Floral Kalam Textile</h4>
+                            <p class="explore-card-artist">By K. Gurappa <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 5,800</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Tree of Life Floral Kalam Textile" data-painting-price="5800" data-painting-form="Kalamkari">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 9: Kalighat -->
+                    <div class="explore-card" data-title="Babu & Cat with Goldfish Narrative" data-artist="Sanatan Chitrakar" data-form="kalighat" data-state="west bengal" data-price="4200" data-desc="Expressive water-based tempera on handmade mill paper, characterized by sweeping brush strokes and playful social commentary." data-img="images/art_forms/kalighat.jpg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/art_forms/kalighat.jpg" alt="Kalighat Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Kalighat</span>
+                                <span class="explore-tag state">West Bengal</span>
+                            </div>
+                            <h4 class="explore-card-title">Babu & Cat with Goldfish Narrative</h4>
+                            <p class="explore-card-artist">By Sanatan Chitrakar <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 4,200</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Babu & Cat with Goldfish Narrative" data-painting-price="4200" data-painting-form="Kalighat">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 10: Pithora -->
+                    <div class="explore-card" data-title="Sacred Seven Horses of Baba Pithora" data-artist="Paresh Rathwa" data-form="pithora" data-state="gujarat" data-price="7600" data-desc="Devotional mural painting of the Rathwa tribe. Painted with natural colors mixed with milk and mahua liquor, welcoming good fortune and blessings." data-img="images/art_forms/pithora.jpg">
+                        <div class="explore-card-img-wrap">
+                            <img src="images/art_forms/pithora.jpg" alt="Pithora Painting">
+                            <div class="explore-card-overlay">
+                                <button class="quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="explore-card-info">
+                            <div class="explore-tag-cluster">
+                                <span class="explore-tag">Pithora</span>
+                                <span class="explore-tag state">Gujarat</span>
+                            </div>
+                            <h4 class="explore-card-title">Sacred Seven Horses of Baba Pithora</h4>
+                            <p class="explore-card-artist">By Paresh Rathwa <span class="verified-check">✓</span></p>
+                            <div class="explore-card-footer">
+                                <div class="explore-price">₹ 7,600</div>
+                                <button class="btn-buy-enquiry" data-painting-title="Sacred Seven Horses of Baba Pithora" data-painting-price="7600" data-painting-form="Pithora">Buy Enquiry</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             TAB 3: Meet the Artist (Profiles & Stories)
+             ======================================================== -->
+        <section id="artists" class="artist-tab-pane" role="tabpanel">
+            <div class="container">
+                <div class="artist-section-heading-box">
+                    <h3 class="artist-section-title">👩‍🎨 Meet the Master Artists</h3>
+                    <p class="artist-section-subtitle">Read intimate stories of struggle, lineage, natural pigment gathering, and artistic dedication</p>
+                </div>
+
+                <div class="artist-story-profiles">
+                    <!-- Profile 1: Sunita Kumari (Manjusha) -->
+                    <div class="artist-full-profile-card">
+                        <div class="artist-left-col">
+                            <div class="artist-big-avatar">SK</div>
+                            <h3>Sunita Kumari</h3>
+                            <div class="artist-location-pill">📍 Bhagalpur, Bihar</div>
+                            <div class="artist-badge-verified">✓ Verified Master Artisan</div>
+                            <button class="btn-contact-artist" data-artist-name="Sunita Kumari" data-artist-spec="Manjusha Art" data-artist-state="Bihar">💬 Contact Artist</button>
+                        </div>
+                        <div class="artist-right-col">
+                            <div class="artist-spec-heading">
+                                <h4>Specialization:</h4>
+                                <span class="artist-spec-chip">Manjusha Art (Bihula-Bisahari Scrolls)</span>
+                            </div>
+                            <div class="artist-journey-text">
+                                <p>
+                                    Born in the Anga region of Bihar, Sunita learned the art of sacred snake painting at the age of seven from her grandmother. Manjusha is unique because it strictly adheres to three sacred colors: <strong>Green</strong> (nature and prosperity), <strong>Pink/Red</strong> (energy and marital blessing), and <strong>Yellow</strong> (sacred earth).
+                                </p>
+                                <p style="margin-top: 8px;">
+                                    "When I grind the Aparajita leaves for green or the Palash flower for red, I am speaking with my ancestors," says Sunita. She has trained over 150 young girls in Bhagalpur to ensure the ancient Angika scroll painting tradition thrives economically and culturally.
+                                </p>
+                            </div>
+                            <div class="artist-gallery-title">🎨 Sunita's Painting Collection:</div>
+                            <div class="artist-gallery-strip">
+                                <div class="artist-gallery-strip-item quick-view-btn" data-title="Bihula Bisahari Snake Legend" data-artist="Sunita Kumari" data-form="Manjusha" data-state="Bihar" data-price="4500" data-img="images/thumbnails/manjusha_folkart.jpeg">
+                                    <img src="images/thumbnails/manjusha_folkart.jpeg" alt="Manjusha 1">
+                                </div>
+                                <div class="artist-gallery-strip-item quick-view-btn" data-title="Angika Sacred Fish & Lotus" data-artist="Sunita Kumari" data-form="Manjusha" data-state="Bihar" data-price="3600" data-img="images/art_forms/manjusha.jpg">
+                                    <img src="images/art_forms/manjusha.jpg" alt="Manjusha 2">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile 2: Ramesh Vartha (Warli) -->
+                    <div class="artist-full-profile-card">
+                        <div class="artist-left-col">
+                            <div class="artist-big-avatar" style="background: linear-gradient(135deg, #319795, #2b6cb0);">RV</div>
+                            <h3>Ramesh Vartha</h3>
+                            <div class="artist-location-pill">📍 Dahanu, Palghar, Maharashtra</div>
+                            <div class="artist-badge-verified">✓ Verified Tribal Master</div>
+                            <button class="btn-contact-artist" data-artist-name="Ramesh Vartha" data-artist-spec="Warli Tribal Art" data-artist-state="Maharashtra">💬 Contact Artist</button>
+                        </div>
+                        <div class="artist-right-col">
+                            <div class="artist-spec-heading">
+                                <h4>Specialization:</h4>
+                                <span class="artist-spec-chip" style="background:#e6fffa; color:#234e52;">Warli Geometric Murals & Canvas</span>
+                            </div>
+                            <div class="artist-journey-text">
+                                <p>
+                                    Ramesh is an elder of the indigenous Warli tribe in the Sahyadri mountains. He uses ancient minimalist geometric codes—circles representing the sun and moon, triangles depicting mountains and trees, and squares symbolizing the sacred enclosure of Mother Earth (Palghat).
+                                </p>
+                                <p style="margin-top: 8px;">
+                                    "Our art has no written script. Our walls are our library," explains Ramesh. He harvests local clay, washes the boards with fresh cow dung, and paints rhythmic village life with pure rice dough and water using crushed bamboo sprigs.
+                                </p>
+                            </div>
+                            <div class="artist-gallery-title">🎨 Ramesh's Painting Collection:</div>
+                            <div class="artist-gallery-strip">
+                                <div class="artist-gallery-strip-item quick-view-btn" data-title="Tarpa Dance Harmony" data-artist="Ramesh Vartha" data-form="Warli" data-state="Maharashtra" data-price="3800" data-img="images/thumbnails/warli_folkart.jpeg">
+                                    <img src="images/thumbnails/warli_folkart.jpeg" alt="Warli 1">
+                                </div>
+                                <div class="artist-gallery-strip-item quick-view-btn" data-title="Village Harvest Celebration" data-artist="Ramesh Vartha" data-form="Warli" data-state="Maharashtra" data-price="4200" data-img="images/art_forms/warli.jpg">
+                                    <img src="images/art_forms/warli.jpg" alt="Warli 2">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile 3: Rabindra Maharana (Pattachitra) -->
+                    <div class="artist-full-profile-card">
+                        <div class="artist-left-col">
+                            <div class="artist-big-avatar" style="background: linear-gradient(135deg, #805ad5, #d53f8c);">RM</div>
+                            <h3>Rabindra Maharana</h3>
+                            <div class="artist-location-pill">📍 Raghurajpur, Puri, Odisha</div>
+                            <div class="artist-badge-verified">✓ National Heritage Awardee</div>
+                            <button class="btn-contact-artist" data-artist-name="Rabindra Maharana" data-artist-spec="Pattachitra & Tala Pattachitra" data-artist-state="Odisha">💬 Contact Artist</button>
+                        </div>
+                        <div class="artist-right-col">
+                            <div class="artist-spec-heading">
+                                <h4>Specialization:</h4>
+                                <span class="artist-spec-chip" style="background:#faf5ff; color:#553c9e;">Pattachitra Traditional Cloth & Palm Leaf</span>
+                            </div>
+                            <div class="artist-journey-text">
+                                <p>
+                                    Hailing from Raghurajpur, India's premier heritage crafts village, Rabindra's lineage dates back to the temple artists who decorated Lord Jagannath's chariots. He spends weeks preparing the 'Patta' (cloth canvas) using tamarind seed glue and chalk stone, polishing it with river pebbles until it shines like glass.
+                                </p>
+                                <p style="margin-top: 8px;">
+                                    All his pigments are prepared strictly from organic minerals: white from sea shells (Shankha), red from Hingula stone, black from coconut soot, and yellow from Harital stone.
+                                </p>
+                            </div>
+                            <div class="artist-gallery-title">🎨 Rabindra's Painting Collection:</div>
+                            <div class="artist-gallery-strip">
+                                <div class="artist-gallery-strip-item quick-view-btn" data-title="Tree of Life & Birds" data-artist="Rabindra Maharana" data-form="Pattachitra" data-state="Odisha" data-price="6200" data-img="images/thumbnails/Pattachitra_folkart.jpeg">
+                                    <img src="images/thumbnails/Pattachitra_folkart.jpeg" alt="Pattachitra 1">
+                                </div>
+                                <div class="artist-gallery-strip-item quick-view-btn" data-title="Dasavatara Divine Journey" data-artist="Rabindra Maharana" data-form="Pattachitra" data-state="Odisha" data-price="7800" data-img="images/art_forms/pattachitra.jpg">
+                                    <img src="images/art_forms/pattachitra.jpg" alt="Pattachitra 2">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             TAB 4: Sell your Art (Registration & Upload Workflow)
+             ======================================================== -->
+        <section id="sell" class="artist-tab-pane" role="tabpanel">
+            <div class="container">
+                <div class="artist-section-heading-box" style="text-align: center; max-width: 750px; margin: 0 auto 3rem;">
+                    <h3 class="artist-section-title" style="justify-content: center;">🖌️ Sell Your Traditional Art</h3>
+                    <p class="artist-section-subtitle">Are you a folk painter, tribal artisan, or hereditary craftsperson? Register directly to reach verified art collectors globally with zero middleman commissions.</p>
+                </div>
+
+                <!-- 6 Step Visual Roadmap -->
+                <div class="workflow-steps-road">
+                    <div class="workflow-step-node active">
+                        <div class="workflow-step-number">1</div>
+                        <h5>Register / Login</h5>
+                    </div>
+                    <div class="workflow-step-node">
+                        <div class="workflow-step-number">2</div>
+                        <h5>Create Artist Profile</h5>
+                    </div>
+                    <div class="workflow-step-node">
+                        <div class="workflow-step-number">3</div>
+                        <h5>Upload Painting Images</h5>
+                    </div>
+                    <div class="workflow-step-node">
+                        <div class="workflow-step-number">4</div>
+                        <h5>Add Description & Price</h5>
+                    </div>
+                    <div class="workflow-step-node">
+                        <div class="workflow-step-number">5</div>
+                        <h5>Submit for Verification</h5>
+                    </div>
+                    <div class="workflow-step-node">
+                        <div class="workflow-step-number">6</div>
+                        <h5>Publish Artwork</h5>
+                    </div>
+                </div>
+
+                <!-- Artist Onboarding Form -->
+                <div class="artist-form-box">
+                    <h4 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem; color: #1a202c;">Step 1 & 2: Artist Registration & Profile Creation</h4>
+                    <p style="color: #718096; margin-bottom: 2rem; font-size: 0.95rem;">Join India's certified folk artisan network. Once registered, you will unlock your private Artist Dashboard.</p>
+
+                    <form id="artist-register-form">
+                        <div class="artist-form-grid">
+                            <div class="art-form-group">
+                                <label for="reg-artist-name">Artist Full Name *</label>
+                                <input type="text" id="reg-artist-name" placeholder="e.g. Sunita Devi / Ramesh Vartha" required>
+                            </div>
+                            <div class="art-form-group">
+                                <label for="reg-artist-phone">Phone / WhatsApp Number *</label>
+                                <input type="tel" id="reg-artist-phone" placeholder="e.g. +91 98765 43210" required>
+                            </div>
+                            <div class="art-form-group">
+                                <label for="reg-artist-email">Email Address *</label>
+                                <input type="email" id="reg-artist-email" placeholder="artist@email.com" required>
+                            </div>
+                            <div class="art-form-group">
+                                <label for="reg-artist-password">Password (min. 8 characters) *</label>
+                                <input type="password" id="reg-artist-password" placeholder="••••••••" minlength="8" required autocomplete="new-password">
+                            </div>
+                            <div class="art-form-group">
+                                <label for="reg-artist-confirm-password">Confirm Password *</label>
+                                <input type="password" id="reg-artist-confirm-password" placeholder="••••••••" minlength="8" required autocomplete="new-password">
+                            </div>
+                            <div class="art-form-group">
+                                <label for="reg-artist-form">Traditional Art Form Specialization *</label>
+                                <select id="reg-artist-form" required>
+                                    <option value="">Select Traditional Art Form</option>
+                                    <option value="Manjusha">Manjusha Art (Bihar)</option>
+                                    <option value="Warli">Warli Tribal Art (Maharashtra)</option>
+                                    <option value="Pattachitra">Pattachitra (Odisha / Bengal)</option>
+                                    <option value="Madhubani">Madhubani / Mithila (Bihar)</option>
+                                    <option value="Gond">Gond Art (Madhya Pradesh)</option>
+                                    <option value="Pichwai">Pichwai (Rajasthan)</option>
+                                    <option value="Saura">Saura Tribal Art (Odisha)</option>
+                                    <option value="Kalamkari">Kalamkari (Andhra Pradesh)</option>
+                                    <option value="Cheriyal">Cheriyal Scrolls (Telangana)</option>
+                                    <option value="Pithora">Pithora (Gujarat)</option>
+                                </select>
+                            </div>
+                            <div class="art-form-group">
+                                <label for="reg-artist-state">State *</label>
+                                <input type="text" id="reg-artist-state" placeholder="e.g. Bihar / Maharashtra" required>
+                            </div>
+                            <div class="art-form-group">
+                                <label for="reg-artist-district">District / Village *</label>
+                                <input type="text" id="reg-artist-district" placeholder="e.g. Bhagalpur, Nathnagar" required>
+                            </div>
+                            <div class="art-form-group">
+                                <label for="reg-artist-pehchan">Artisan Pehchan Card / Govt ID (Optional)</label>
+                                <input type="text" id="reg-artist-pehchan" placeholder="e.g. PEHCHAN-IND-87291">
+                            </div>
+                            <div class="art-form-group">
+                                <label for="reg-artist-years">Years of Experience Practicing Art *</label>
+                                <input type="number" id="reg-artist-years" placeholder="e.g. 15" min="1" required>
+                            </div>
+                            <div class="art-form-group form-full-span">
+                                <label for="reg-artist-story">Your Cultural Journey & Heritage Story *</label>
+                                <textarea id="reg-artist-story" rows="4" placeholder="Tell us about how you learned this art, natural pigments you use, your community rituals, and message for collectors..." required></textarea>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 2rem; display: flex; justify-content: flex-end; gap: 1rem;">
+                            <button type="submit" class="btn-primary-art">
+                                Save Profile & Go to Dashboard ➔
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             TAB 5: Buy Artwork (Enquiry, Orders & Sample Upload Form)
+             ======================================================== -->
+        <section id="buy" class="artist-tab-pane" role="tabpanel">
+            <div class="container">
+                <div class="artist-section-heading-box">
+                    <h3 class="artist-section-title">🛒 Place Artwork Enquiry & Orders</h3>
+                    <p class="artist-section-subtitle">Support traditional masters through direct fair-trade purchases, custom commission requests, or upload sample paintings</p>
+                </div>
+
+                <div class="buy-split-grid">
+                    <!-- Column 1: Order & Purchase Enquiry Form -->
+                    <div class="buy-card-container">
+                        <div class="buy-card-header">
+                            <h3>Place Purchase / Buy Enquiry</h3>
+                            <p>Direct communication with the artisan coordinator. Guaranteed authenticity certificate included.</p>
+                        </div>
+
+                        <div id="selected-artwork-notice" class="system-notice-badge" style="display: none; background: #feebc8; color: #9c4221; margin-bottom: 1.5rem;">
+                            <!-- Filled dynamically when user clicks Buy Enquiry from other tabs -->
+                        </div>
+
+                        <form id="buy-order-form">
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="order-artwork-select">Select Artwork for Enquiry / Order *</label>
+                                <select id="order-artwork-select" required>
+                                    <option value="">-- Choose from Gallery --</option>
+                                    <option value="Bihula Bisahari Tale - Sacred Snake Scroll">Bihula Bisahari Tale (Manjusha - ₹4,500)</option>
+                                    <option value="Circle of Life Tarpa Dance">Circle of Life Tarpa Dance (Warli - ₹3,800)</option>
+                                    <option value="Tree of Eternity & Forest Dwellers">Tree of Eternity (Pattachitra - ₹6,200)</option>
+                                    <option value="Lotus Grove of Shreenathji">Lotus Grove of Shreenathji (Pichwai - ₹8,500)</option>
+                                    <option value="Idital Ancestor Tree">Idital Ancestor Tree (Saura - ₹3,200)</option>
+                                    <option value="Kohbar of Fertility">Kohbar of Fertility (Madhubani - ₹5,400)</option>
+                                    <option value="Spiritual Mahua Tree">Spiritual Mahua Tree (Gond - ₹4,900)</option>
+                                    <option value="Custom Traditional Commission">Custom Commission (Request Custom Painting)</option>
+                                </select>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="buyer-name">Your Full Name *</label>
+                                <input type="text" id="buyer-name" placeholder="e.g. Anita Sharma" required>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="buyer-phone">Phone / WhatsApp Number *</label>
+                                <input type="tel" id="buyer-phone" placeholder="e.g. +91 98765 43210" required>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="buyer-email">Email Address *</label>
+                                <input type="email" id="buyer-email" placeholder="your@email.com" required>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="buyer-address">Shipping Delivery Address (with PIN code) *</label>
+                                <textarea id="buyer-address" rows="3" placeholder="House/Flat No, Street, Landmark, City, State, PIN code" required></textarea>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.5rem;">
+                                <label for="order-payment-preference">Preferred Payment Mode</label>
+                                <select id="order-payment-preference">
+                                    <option value="upi">Direct UPI / Bank Transfer to Artisan Account</option>
+                                    <option value="cod">Cash on Delivery (Verified Pin codes)</option>
+                                    <option value="online">Debit / Credit Card / Netbanking</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn-primary-art" style="width: 100%; justify-content: center;">
+                                Submit Buy Enquiry & Place Order ➔
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Column 2: Exact Sample Artist Upload Form specified by User -->
+                    <div class="buy-card-container">
+                        <div class="buy-card-header">
+                            <h3>Upload Your Artwork</h3>
+                            <p>Sample artist upload form for testing and onboarding new folk artworks</p>
+                        </div>
+
+                        <form id="sample-upload-form">
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="upload-artist-name">Artist Name *</label>
+                                <input type="text" id="upload-artist-name" value="Sunita Kumari" required>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="upload-art-form">Traditional Art Form *</label>
+                                <select id="upload-art-form" required>
+                                    <option value="Manjusha" selected>Manjusha</option>
+                                    <option value="Warli">Warli</option>
+                                    <option value="Pattachitra">Pattachitra</option>
+                                    <option value="Madhubani">Madhubani</option>
+                                    <option value="Gond">Gond</option>
+                                    <option value="Pichwai">Pichwai</option>
+                                    <option value="Saura">Saura</option>
+                                    <option value="Cheriyal">Cheriyal</option>
+                                    <option value="Kalighat">Kalighat</option>
+                                    <option value="Pithora">Pithora</option>
+                                </select>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="upload-painting-title">Painting Title *</label>
+                                <input type="text" id="upload-painting-title" value="Bihula Bisahari Snake Legend - Silk Cloth" required>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="upload-painting-price">Painting Price (₹) *</label>
+                                <input type="number" id="upload-painting-price" value="4500" min="100" required>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label for="upload-painting-desc">Artwork Description *</label>
+                                <textarea id="upload-painting-desc" rows="3" required>Traditional Angika folk painting depicting Bihula and five snake sisters. Created with natural green, pink, and yellow mineral colors on handmade tussar silk.</textarea>
+                            </div>
+
+                            <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                                <label>Upload Painting Photos</label>
+                                <div class="upload-dropzone" onclick="document.getElementById('upload-file-input').click()">
+                                    <div class="upload-dropzone-icon">📷</div>
+                                    <div style="font-weight: 700; color: #4a5568;">Click or Drag Photos Here</div>
+                                    <div class="upload-dropzone-note">Supports JPG, JPEG, PNG, WEBP (Max 15MB)</div>
+                                    <input type="file" id="upload-file-input" style="display: none;" accept="image/*">
+                                </div>
+                            </div>
+
+                            <div class="system-notice-badge">
+                                <span>ℹ️</span> Image upload will be enabled in the actual website
+                            </div>
+
+                            <button type="submit" class="btn-secondary-art" style="width: 100%; justify-content: center; background: var(--artist-primary); color: white; border: none;">
+                                🚀 Submit Artwork for Verification
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             TAB 6: Artist Dashboard (Manage Paintings & Earnings)
+             ======================================================== -->
+        <section id="dashboard" class="artist-tab-pane" role="tabpanel">
+            <div class="container">
+                <!-- Dashboard Top Banner -->
+                <div class="dashboard-top-bar">
+                    <div class="dashboard-user-info">
+                        <div class="dashboard-avatar">SK</div>
+                        <div class="dashboard-user-meta">
+                            <h3>Sunita Kumari • Artist Dashboard</h3>
+                            <p>Specialization: Manjusha Art (Bhagalpur, Bihar) • Registered Artisan ID: #MNJ-8421</p>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="dashboard-demo-tag">Demo • Classified Artist Profile</span>
+                    </div>
+                </div>
+
+                <!-- 4 Metrics Specified by User -->
+                <div class="dashboard-stats-grid">
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-icon">🎨</div>
+                        <div class="dash-stat-label">My Paintings</div>
+                        <div class="dash-stat-value" id="dash-stat-paintings">14</div>
+                        <div class="dash-stat-sub">11 active on marketplace</div>
+                    </div>
+
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-icon">📦</div>
+                        <div class="dash-stat-label">Orders Received</div>
+                        <div class="dash-stat-value">18</div>
+                        <div class="dash-stat-sub">3 awaiting shipment</div>
+                    </div>
+
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-icon">💰</div>
+                        <div class="dash-stat-label">Total Earnings</div>
+                        <div class="dash-stat-value">₹ 68,400</div>
+                        <div class="dash-stat-sub">Direct artisan account transfer</div>
+                    </div>
+
+                    <div class="dash-stat-card">
+                        <div class="dash-stat-icon">💬</div>
+                        <div class="dash-stat-label">Buyer Enquiries</div>
+                        <div class="dash-stat-value">8</div>
+                        <div class="dash-stat-sub">2 new messages today</div>
+                    </div>
+                </div>
+
+                <!-- Dashboard Feature Panels -->
+                <div class="dashboard-features-section">
+                    <div class="dash-feature-header">
+                        <h3>📋 Dashboard Features: Manage Paintings & Orders</h3>
+                        <div>
+                            <button class="btn-primary-art" style="padding: 8px 18px; font-size: 0.85rem;" data-switch-tab="buy">
+                                + Add New Artwork
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Manage Paintings & Availability Table -->
+                    <h4 style="font-size: 1.15rem; font-weight: 700; color: #2d3748; margin-bottom: 1rem;">
+                        1. Edit Painting Information & Manage Artwork Availability
+                    </h4>
+                    <div class="dash-table-wrapper" style="margin-bottom: 2.5rem;">
+                        <table class="dash-data-table">
+                            <thead>
+                                <tr>
+                                    <th>Artwork</th>
+                                    <th>Title</th>
+                                    <th>Art Form</th>
+                                    <th>Price</th>
+                                    <th>Availability Status</th>
+                                    <th>Views</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><img src="images/thumbnails/manjusha_folkart.jpeg" alt="Thumb" class="dash-table-thumb"></td>
+                                    <td><strong class="dash-title">Bihula Bisahari Tale - Sacred Snake Scroll</strong></td>
+                                    <td>Manjusha</td>
+                                    <td>₹ 4,500</td>
+                                    <td><span class="dash-status-pill available">Available</span></td>
+                                    <td>342</td>
+                                    <td>
+                                        <button class="dash-action-btn dash-edit-btn">Edit Info</button>
+                                        <button class="dash-action-btn dash-toggle-avail">Mark Sold</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/art_forms/manjusha.jpg" alt="Thumb" class="dash-table-thumb"></td>
+                                    <td><strong class="dash-title">Sacred Angika Lotus & Sun Motif</strong></td>
+                                    <td>Manjusha</td>
+                                    <td>₹ 3,600</td>
+                                    <td><span class="dash-status-pill available">Available</span></td>
+                                    <td>218</td>
+                                    <td>
+                                        <button class="dash-action-btn dash-edit-btn">Edit Info</button>
+                                        <button class="dash-action-btn dash-toggle-avail">Mark Sold</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/thumbnails/manjusha-thumb.jpg" alt="Thumb" class="dash-table-thumb"></td>
+                                    <td><strong class="dash-title">Traditional Wedding Manjusha Box Panel</strong></td>
+                                    <td>Manjusha</td>
+                                    <td>₹ 5,200</td>
+                                    <td><span class="dash-status-pill sold">Sold Out</span></td>
+                                    <td>589</td>
+                                    <td>
+                                        <button class="dash-action-btn dash-edit-btn">Edit Info</button>
+                                        <button class="dash-action-btn dash-toggle-avail">Mark Available</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/thumbnails/manjusha_folkart.jpeg" alt="Thumb" class="dash-table-thumb"></td>
+                                    <td><strong class="dash-title">Bihula in Heaven - Silk Canvas</strong></td>
+                                    <td>Manjusha</td>
+                                    <td>₹ 6,000</td>
+                                    <td><span class="dash-status-pill review">Under Verification</span></td>
+                                    <td>14</td>
+                                    <td>
+                                        <button class="dash-action-btn dash-edit-btn">Edit Info</button>
+                                        <button class="dash-action-btn" disabled style="opacity: 0.5;">Pending</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- View Orders and Payments Section -->
+                    <h4 style="font-size: 1.15rem; font-weight: 700; color: #2d3748; margin-bottom: 1rem;">
+                        2. View Orders and Direct Payments
+                    </h4>
+                    <div class="dash-table-wrapper">
+                        <table class="dash-data-table">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Buyer Name</th>
+                                    <th>Artwork Ordered</th>
+                                    <th>Amount</th>
+                                    <th>Payment Status</th>
+                                    <th>Fulfillment Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>#ORD-89210</strong></td>
+                                    <td>Aarav Mehta (Mumbai)</td>
+                                    <td>Bihula Bisahari Tale Scroll</td>
+                                    <td><strong>₹ 4,500</strong></td>
+                                    <td><span class="dash-status-pill available">Paid to Bank</span></td>
+                                    <td><span style="color:#2b6cb0; font-weight:600;">Dispatched (India Post)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#ORD-89194</strong></td>
+                                    <td>Meera Swaminathan (Chennai)</td>
+                                    <td>Traditional Wedding Box Panel</td>
+                                    <td><strong>₹ 5,200</strong></td>
+                                    <td><span class="dash-status-pill available">Paid to Bank</span></td>
+                                    <td><span style="color:#38a169; font-weight:600;">Delivered</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#ORD-89045</strong></td>
+                                    <td>Dr. Rajesh Mukherjee (Kolkata)</td>
+                                    <td>Sacred Angika Lotus & Sun Motif</td>
+                                    <td><strong>₹ 3,600</strong></td>
+                                    <td><span class="dash-status-pill available">Paid to Bank</span></td>
+                                    <td><span style="color:#38a169; font-weight:600;">Delivered</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Artwork Details Lightbox Modal -->
+    <div id="artwork-details-modal" class="art-modal-backdrop" role="dialog" aria-modal="true">
+        <div class="art-modal-dialog">
+            <button type="button" class="art-modal-close-btn" id="artwork-modal-close" aria-label="Close modal">&times;</button>
+            <div class="art-modal-body">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start;">
+                    <div style="border-radius: 16px; overflow: hidden; background: #edf2f7; box-shadow: 0 8px 20px rgba(0,0,0,0.1);">
+                        <img id="modal-art-img" src="" alt="Artwork Preview" style="width: 100%; height: 320px; object-fit: cover; display: block;">
+                    </div>
+                    <div>
+                        <div style="display: flex; gap: 6px; margin-bottom: 0.6rem;">
+                            <span id="modal-art-form" class="explore-tag" style="background:#fed7d7; color:#9b2c2c;">Manjusha</span>
+                            <span id="modal-art-state" class="explore-tag">Bihar</span>
+                        </div>
+                        <h3 id="modal-art-title" style="font-size: 1.5rem; font-weight: 800; color: #1a202c; margin-bottom: 0.4rem; line-height: 1.3;">Artwork Title</h3>
+                        <p id="modal-art-artist" style="font-size: 1rem; color: #718096; margin-bottom: 1.2rem; font-weight: 600;">By Master Artisan</p>
+                        
+                        <div style="font-size: 1.8rem; font-weight: 800; color: #e53e3e; margin-bottom: 1.2rem;" id="modal-art-price">₹ 4,500</div>
+                        
+                        <h5 style="font-size: 0.9rem; font-weight: 700; color: #4a5568; margin-bottom: 0.4rem; text-transform: uppercase;">Cultural Heritage & Materials:</h5>
+                        <p id="modal-art-desc" style="font-size: 0.95rem; color: #4a5568; line-height: 1.6; margin-bottom: 1.8rem;">
+                            Handmade organic creation using natural mineral pigments.
+                        </p>
+
+                        <button id="modal-art-buy-btn" class="btn-primary-art" style="width: 100%; justify-content: center;">
+                            Proceed to Buy Enquiry ➔
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Artist Modal -->
+    <div id="contact-artist-modal" class="art-modal-backdrop" role="dialog" aria-modal="true">
+        <div class="art-modal-dialog" style="max-width: 520px;">
+            <button type="button" class="art-modal-close-btn" id="contact-artist-close" aria-label="Close modal">&times;</button>
+            <div class="art-modal-body">
+                <div style="text-align: center; margin-bottom: 1.5rem;">
+                    <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">💌</div>
+                    <h3 style="font-size: 1.4rem; font-weight: 800; color: #1a202c;">Contact Traditional Artist</h3>
+                    <p style="color: #718096; font-size: 0.92rem;">Send a message, appreciation note, or custom commission query to <strong id="contact-modal-artist-name">Sunita Kumari</strong> (<span id="contact-modal-art-spec">Manjusha Art</span>).</p>
+                </div>
+                <form id="contact-artist-form">
+                    <input type="hidden" id="contact-artist-name-input">
+                    <div class="art-form-group" style="margin-bottom: 1rem;">
+                        <label for="contact-sender-name">Your Name *</label>
+                        <input type="text" id="contact-sender-name" placeholder="Your full name" required>
+                    </div>
+                    <div class="art-form-group" style="margin-bottom: 1rem;">
+                        <label for="contact-sender-phone">Your Phone / WhatsApp *</label>
+                        <input type="tel" id="contact-sender-phone" placeholder="e.g. +91 98765 43210" required>
+                    </div>
+                    <div class="art-form-group" style="margin-bottom: 1.2rem;">
+                        <label for="contact-message">Message for the Artist *</label>
+                        <textarea id="contact-message" rows="4" placeholder="Ask about custom size, framing, motifs, or express your appreciation for their ancestral heritage..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary-art" style="width: 100%; justify-content: center;">
+                        Send Message to Artisan ➔
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" style="background: #1a202c; color: white; padding: 3rem 0; margin-top: 4rem;">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
+                <div>
+                    <h3 style="color: #fed7d7; font-size: 1.3rem; margin-bottom: 0.5rem;">🎨 From Canvas To Classroom</h3>
+                    <p style="color: #a0aec0; font-size: 0.9rem;">Preserving indigenous artistic heritage through technology, documentation, and direct fair-trade artisan support.</p>
+                </div>
+                <div style="color: #cbd5e0; font-size: 0.85rem;">
+                    &copy; 2024 From Canvas To Classroom. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/artist.js"></script>
+    <script src="js/exhibition-audio-zoom.js"></script>
+</body>
+</html>

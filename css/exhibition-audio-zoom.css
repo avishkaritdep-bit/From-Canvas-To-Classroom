@@ -1,0 +1,730 @@
+/* ========================================================
+   From Canvas To Classroom - Audio, Zoom & Virtual Tour CSS
+   ======================================================== */
+
+/* --------------------------------------------------------
+   1. Audio Pronunciation & Vocabulary Tooltips
+   -------------------------------------------------------- */
+.vocab-audio-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(229, 62, 62, 0.08);
+    border: 1px solid rgba(229, 62, 62, 0.25);
+    color: #c53030;
+    padding: 2px 8px;
+    border-radius: 14px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+    vertical-align: middle;
+}
+
+.vocab-audio-tag:hover {
+    background: #e53e3e;
+    color: white;
+    border-color: #e53e3e;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(229, 62, 62, 0.3);
+}
+
+.vocab-audio-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 0;
+    margin-left: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: inherit;
+    transition: transform 0.2s ease;
+}
+
+.vocab-audio-tag:hover .vocab-audio-btn {
+    transform: scale(1.2);
+}
+
+/* Floating Audio Pronunciation Toast / Tooltip */
+.vocab-audio-tooltip {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: #1a202c;
+    color: white;
+    border: 1.5px solid #e53e3e;
+    padding: 12px 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 10006;
+    font-size: 0.92rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    max-width: 90vw;
+}
+
+.vocab-audio-tooltip.active {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.vocab-tooltip-icon {
+    font-size: 1.5rem;
+    animation: soundWave 1.2s infinite;
+}
+
+@keyframes soundWave {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.vocab-tooltip-word {
+    font-weight: 700;
+    color: #feb2b2;
+}
+
+.vocab-tooltip-phonetic {
+    font-family: monospace;
+    color: #fbd38d;
+    font-size: 0.85rem;
+}
+
+.vocab-tooltip-meaning {
+    color: #cbd5e0;
+    font-size: 0.85rem;
+}
+
+/* --------------------------------------------------------
+   2. Artwork Zoom & Texture Viewer Modal
+   -------------------------------------------------------- */
+.texture-zoom-modal-backdrop {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(10, 10, 18, 0.88);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10003;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    padding: 1.5rem;
+}
+
+.texture-zoom-modal-backdrop.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.texture-zoom-dialog {
+    background: #171923;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    width: 100%;
+    max-width: 1100px;
+    max-height: 92vh;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6), 0 0 50px rgba(229, 62, 62, 0.2);
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    overflow: hidden;
+    position: relative;
+    transform: scale(0.92);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.texture-zoom-modal-backdrop.active .texture-zoom-dialog {
+    transform: scale(1);
+}
+
+.zoom-viewport-container {
+    background: #000;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: crosshair;
+    user-select: none;
+    min-height: 480px;
+}
+
+.zoom-target-image {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    object-fit: contain;
+    transition: filter 0.3s ease;
+}
+
+/* Magnifying Loupe Lens */
+.zoom-loupe-lens {
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 3px solid #e53e3e;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.6), inset 0 0 20px rgba(0, 0, 0, 0.3);
+    pointer-events: none;
+    display: none;
+    background-repeat: no-repeat;
+    z-index: 10;
+    backdrop-filter: brightness(1.05);
+}
+
+.zoom-instructions-pill {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.75);
+    color: #e2e8f0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    pointer-events: none;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    white-space: nowrap;
+}
+
+.zoom-sidebar {
+    padding: 2.2rem;
+    color: #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    background: linear-gradient(145deg, #1a202c, #171923);
+    border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.zoom-sidebar-header {
+    margin-bottom: 1.5rem;
+}
+
+.zoom-tag-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 0.6rem;
+}
+
+.zoom-art-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.3;
+    margin-bottom: 0.3rem;
+}
+
+.zoom-art-artist {
+    font-size: 0.95rem;
+    color: #a0aec0;
+}
+
+.texture-analysis-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.texture-analysis-card h4 {
+    font-size: 0.95rem;
+    color: #feb2b2;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.texture-feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.88rem;
+}
+
+.texture-feature-list li {
+    display: flex;
+    gap: 8px;
+    line-height: 1.5;
+}
+
+.texture-feature-list li strong {
+    color: #edf2f7;
+    min-width: 105px;
+}
+
+/* Texture Visual Filter Modes */
+.texture-filters-toolbar {
+    margin-top: auto;
+    padding-top: 1.2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.texture-filters-title {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #a0aec0;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+}
+
+.texture-filter-buttons {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.texture-filter-btn {
+    background: rgba(255, 255, 255, 0.08);
+    color: #cbd5e0;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 5px 12px;
+    border-radius: 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.texture-filter-btn:hover {
+    background: rgba(255, 255, 255, 0.18);
+    color: white;
+}
+
+.texture-filter-btn.active {
+    background: #e53e3e;
+    color: white;
+    border-color: #e53e3e;
+}
+
+.zoom-close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-size: 1.4rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    z-index: 20;
+}
+
+.zoom-close-btn:hover {
+    background: #e53e3e;
+    transform: rotate(90deg);
+}
+
+/* --------------------------------------------------------
+   3. Virtual Exhibition / Fullscreen Walkthrough Mode
+   -------------------------------------------------------- */
+.tour-trigger-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #2b6cb0 0%, #805ad5 100%);
+    color: white;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(128, 90, 213, 0.35);
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.tour-trigger-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(128, 90, 213, 0.5);
+    color: white;
+}
+
+.virtual-exhibition-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #0d0f17;
+    z-index: 10005;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.virtual-exhibition-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Top Exhibition Control Bar */
+.exhibition-top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(13, 15, 23, 0.9);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    z-index: 10;
+}
+
+.exhibition-branding {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.exhibition-hall-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0;
+}
+
+.exhibition-hall-sub {
+    font-size: 0.8rem;
+    color: #a0aec0;
+}
+
+.exhibition-controls-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.audio-flute-toggle-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #feb2b2;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+}
+
+.audio-flute-toggle-btn.playing {
+    background: linear-gradient(135deg, #e53e3e, #dd6b20);
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 0 15px rgba(229, 62, 62, 0.4);
+}
+
+.exhibition-close-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.exhibition-close-btn:hover {
+    background: #e53e3e;
+    transform: rotate(90deg);
+}
+
+/* Exhibition Stage (Main Gallery Canvas) */
+.exhibition-stage {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 2rem 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Ambient Museum Spotlight Glow */
+.exhibition-stage::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: 20%;
+    width: 60%;
+    height: 80%;
+    background: radial-gradient(ellipse at center, rgba(255, 215, 0, 0.08) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.exhibition-artwork-frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    max-height: 70vh;
+}
+
+.exhibition-artwork-image {
+    max-width: 100%;
+    max-height: 65vh;
+    border-radius: 18px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(255, 215, 0, 0.15);
+    border: 8px solid #2d3748;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.exhibition-artwork-image:hover {
+    transform: scale(1.02);
+}
+
+/* Museum Placard Details Card */
+.exhibition-placard {
+    background: rgba(26, 32, 44, 0.85);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    padding: 2.2rem;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    animation: fadeInSlide 0.4s ease-out forwards;
+}
+
+@keyframes fadeInSlide {
+    from { opacity: 0; transform: translateX(20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.placard-badge-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.placard-form-badge {
+    background: #e53e3e;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 12px;
+}
+
+.placard-state-badge {
+    background: rgba(255, 255, 255, 0.1);
+    color: #e2e8f0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 12px;
+}
+
+.placard-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.25;
+    margin-bottom: 0.4rem;
+}
+
+.placard-artist {
+    font-size: 1rem;
+    color: #feb2b2;
+    margin-bottom: 1.2rem;
+    font-weight: 600;
+}
+
+.placard-story {
+    font-size: 0.98rem;
+    color: #cbd5e0;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.placard-curator-quote {
+    background: rgba(229, 62, 62, 0.1);
+    border-left: 3px solid #e53e3e;
+    padding: 10px 14px;
+    border-radius: 0 12px 12px 0;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: #fed7d7;
+    margin-bottom: 1.5rem;
+}
+
+.placard-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.placard-action-btn {
+    background: white;
+    color: #1a202c;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.placard-action-btn:hover {
+    background: #feb2b2;
+    transform: translateY(-2px);
+}
+
+.placard-action-narrate {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.placard-action-narrate:hover {
+    background: #e53e3e;
+    border-color: #e53e3e;
+    color: white;
+}
+
+/* Bottom Gallery Strip & Carousel Controls */
+.exhibition-bottom-bar {
+    padding: 1rem 2rem 1.5rem;
+    background: rgba(13, 15, 23, 0.95);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    z-index: 10;
+}
+
+.exhibition-progress-info {
+    font-size: 0.88rem;
+    color: #a0aec0;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.exhibition-nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.exhibition-nav-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.exhibition-nav-btn:hover {
+    background: #e53e3e;
+    border-color: #e53e3e;
+    transform: scale(1.08);
+}
+
+.exhibition-thumbnail-strip {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 4px;
+    max-width: 600px;
+}
+
+.exhibition-thumb-item {
+    width: 60px;
+    height: 48px;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid transparent;
+    opacity: 0.6;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+}
+
+.exhibition-thumb-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.exhibition-thumb-item.active {
+    opacity: 1;
+    border-color: #e53e3e;
+    transform: scale(1.1);
+    box-shadow: 0 0 12px rgba(229, 62, 62, 0.6);
+}
+
+.exhibition-thumb-item:hover {
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .texture-zoom-dialog {
+        grid-template-columns: 1fr;
+        max-height: 85vh;
+    }
+    .zoom-viewport-container {
+        min-height: 320px;
+    }
+    .exhibition-stage {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+        gap: 1.5rem;
+        overflow-y: auto;
+    }
+    .exhibition-artwork-image {
+        max-height: 45vh;
+    }
+    .exhibition-bottom-bar {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+    .exhibition-thumbnail-strip {
+        max-width: 100%;
+    }
+}

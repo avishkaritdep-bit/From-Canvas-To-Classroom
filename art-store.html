@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Store - Our Educational Collection | From Canvas To Classroom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/store.css">
+    <link rel="stylesheet" href="css/exhibition-audio-zoom.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <h2>🎨 From Canvas To Classroom</h2>
+            </a>
+            <button class="nav-toggle" onclick="toggleMenu()" aria-label="Toggle Navigation">☰</button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="art-library.html">Art Library</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="animations.html">Animations</a></li>
+                <li><a href="artist.html">Artist</a></li>
+                <li><a href="art-store.html" class="active">Art Store</a></li>
+                <li><a href="sdg-initiatives.html">SDG & Govt</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="language" aria-label="Select Language">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="mr">मराठी</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <main style="margin-top: 72px;">
+        <!-- Hero Header -->
+        <section class="store-header">
+            <div class="container">
+                <div class="store-header-content">
+                    <div class="breadcrumb" style="justify-content: center; margin-bottom: 16px;">
+                        <a href="index.html" style="color: #fed7aa; text-decoration: none;">Home</a> &gt; Art Store &gt; Our Educational Collection
+                    </div>
+                    <div class="store-badge">🛍️ Living Heritage Classroom & Studio Supplies</div>
+                    <h1>Our Educational Collection</h1>
+                    <p>
+                        Authentic tactile learning kits, calibrated practice workbooks, narrative sequencing decks, and certified curriculum manuals designed for schools, teachers, homeschoolers, and culture enthusiasts to master India's 20 living folk and tribal art traditions.
+                    </p>
+
+                    <div class="store-guarantees">
+                        <div class="guarantee-item">🚚 Free Pan-India Shipping over ₹999</div>
+                        <div class="guarantee-item">🎓 NEP 2020 Arts Integration Aligned</div>
+                        <div class="guarantee-item">🌿 Archival & Eco-Safe Materials</div>
+                        <div class="guarantee-item">🤝 Direct Royalties to Tribal Artisan Guilds</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sticky Controls Bar: Filter, Search, Currency, Cart Toggle -->
+        <section class="store-controls-section">
+            <div class="container store-controls-container">
+                <div class="filter-pills">
+                    <button type="button" class="filter-pill active" data-category="all">All Items (7)</button>
+                    <button type="button" class="filter-pill" data-category="cards">Flashcards</button>
+                    <button type="button" class="filter-pill" data-category="workbooks">Drawing Books</button>
+                    <button type="button" class="filter-pill" data-category="storytelling">Storytelling</button>
+                    <button type="button" class="filter-pill" data-category="maps">Maps</button>
+                    <button type="button" class="filter-pill" data-category="manuals">Educator Manuals</button>
+                    <button type="button" class="filter-pill" data-category="bundles">Complete Bundles</button>
+                </div>
+
+                <div class="store-actions">
+                    <div class="store-search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="store-search" placeholder="Search kits, books..." aria-label="Search products">
+                    </div>
+
+                    <div class="currency-toggle" aria-label="Currency Selector">
+                        <button type="button" class="curr-btn active" id="curr-inr">₹ INR</button>
+                        <button type="button" class="curr-btn" id="curr-usd">$ USD</button>
+                    </div>
+
+                    <button type="button" class="cart-pill-btn" data-cart-toggle aria-label="View Cart">
+                        <span>🛒 Cart</span>
+                        <span class="cart-badge-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="store-products-section">
+            <div class="container">
+                <div class="store-section-title">
+                    <h2>Explore The Educational Collection</h2>
+                    <p>Tactile learning tools curated by traditional master artists and heritage researchers to bridge ancestral wisdom into modern classrooms.</p>
+                </div>
+
+                <!-- Dynamic Grid injected by js/store.js -->
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be dynamically loaded here -->
+                </div>
+
+                <!-- Institutional / School Bulk Orders Banner -->
+                <div class="institutional-banner">
+                    <div class="institutional-text">
+                        <span style="background: rgba(254, 215, 170, 0.2); color: #fed7aa; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; display: inline-block; margin-bottom: 12px;">🏫 School & University Programs</span>
+                        <h2>Bulk Classroom & Institutional Orders</h2>
+                        <p>
+                            Equip entire classrooms, art studios, and district libraries with verified folk art curriculum kits. We provide GST invoicing, certified teacher training workshops, and custom localized kits for state education boards and NGOs.
+                        </p>
+
+                        <div class="bulk-tiers-grid">
+                            <div class="tier-card">
+                                <span class="tier-qty">10 – 49 Kits</span>
+                                <span class="tier-discount">15% OFF</span>
+                            </div>
+                            <div class="tier-card">
+                                <span class="tier-qty">50 – 199 Kits</span>
+                                <span class="tier-discount">25% OFF</span>
+                            </div>
+                            <div class="tier-card">
+                                <span class="tier-qty">200+ Kits</span>
+                                <span class="tier-discount">35% OFF + Free Training</span>
+                            </div>
+                        </div>
+
+                        <div class="institutional-actions">
+                            <button type="button" class="btn btn-gold" id="request-quote-btn" style="border: none; padding: 12px 24px; border-radius: 8px; font-weight: 800; cursor: pointer;">
+                                📝 Request School Quote
+                            </button>
+                            <a href="pdfs/documentation/project-summary.pdf" target="_blank" class="btn btn-outline" style="color: #ffffff; border: 1.5px solid rgba(255,255,255,0.4); padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 700;">
+                                📥 Download Curriculum Brochure
+                            </a>
+                        </div>
+                    </div>
+
+                    <div style="background: rgba(255,255,255,0.06); padding: 30px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.12);">
+                        <h4 style="color: #fed7aa; margin-top: 0; font-size: 1.15rem; margin-bottom: 14px;">🌟 Institutional Partner Benefits</h4>
+                        <ul style="list-style: none; padding: 0; margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.8;">
+                            <li>✓ Official CBSE & ICSE Arts Integration Mapping</li>
+                            <li>✓ Free Virtual Teacher-Training Masterclasses</li>
+                            <li>✓ Re-printable Classroom Worksheet Licenses</li>
+                            <li>✓ Student Achievement Heritage Badges & Pins</li>
+                            <li>✓ Dedicated School Relationship Officer</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Educator Endorsements -->
+        <section style="padding: 70px 0; background: #ffffff; border-top: 1px solid var(--color-border);">
+            <div class="container">
+                <div style="text-align: center; max-width: 650px; margin: 0 auto 40px;">
+                    <span style="color: var(--color-primary); font-weight: 800; text-transform: uppercase; font-size: 0.84rem; letter-spacing: 0.5px;">Teacher & Parent Feedback</span>
+                    <h2 style="font-size: 2.2rem; font-weight: 800; color: var(--color-dark); margin-top: 8px;">Loved in Over 450+ Classrooms</h2>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 26px;">
+                    <div style="background: #f8fafc; padding: 30px; border-radius: 16px; border: 1px solid var(--color-border);">
+                        <div style="color: #d97706; margin-bottom: 12px; font-size: 1.1rem;">★★★★★</div>
+                        <p style="font-size: 0.96rem; color: var(--color-slate-light); line-height: 1.6; font-style: italic; margin-bottom: 16px;">
+                            "The Folk Art Flashcards and Dotted Drawing Book completely transformed our grade 5 arts period. Students were mesmerized by the rhythm of Gond dot patterns!"
+                        </p>
+                        <strong style="color: var(--color-dark); display: block;">— Sunita Ramaswamy</strong>
+                        <span style="font-size: 0.82rem; color: var(--color-muted);">Head of Arts, Kendriya Vidyalaya</span>
+                    </div>
+
+                    <div style="background: #f8fafc; padding: 30px; border-radius: 16px; border: 1px solid var(--color-border);">
+                        <div style="color: #d97706; margin-bottom: 12px; font-size: 1.1rem;">★★★★★</div>
+                        <p style="font-size: 0.96rem; color: var(--color-slate-light); line-height: 1.6; font-style: italic; margin-bottom: 16px;">
+                            "The Teacher & Parent Manual took away all the guesswork. Having scripted lesson prompts and historical community attribution makes teaching folk art authentic and respectful."
+                        </p>
+                        <strong style="color: var(--color-dark); display: block;">— Dr. Alok Mukherjee</strong>
+                        <span style="font-size: 0.82rem; color: var(--color-muted);">Curriculum Consultant & Art Historian</span>
+                    </div>
+
+                    <div style="background: #f8fafc; padding: 30px; border-radius: 16px; border: 1px solid var(--color-border);">
+                        <div style="color: #d97706; margin-bottom: 12px; font-size: 1.1rem;">★★★★★</div>
+                        <p style="font-size: 0.96rem; color: var(--color-slate-light); line-height: 1.6; font-style: italic; margin-bottom: 16px;">
+                            "The Complete Educational Kit is breathtaking. The natural geru and indigo pigments, together with the bamboo stylus, gave my children a true sensory connection to ancestral craft."
+                        </p>
+                        <strong style="color: var(--color-dark); display: block;">— Meera Chandrasekhar</strong>
+                        <span style="font-size: 0.82rem; color: var(--color-muted);">Homeschooling Parent, Bangalore</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="store-faq-section">
+            <div class="container">
+                <div style="text-align: center; max-width: 600px; margin: 0 auto 40px;">
+                    <span style="color: var(--color-primary); font-weight: 800; text-transform: uppercase; font-size: 0.84rem; letter-spacing: 0.5px;">Frequently Asked Questions</span>
+                    <h2 style="font-size: 2.2rem; font-weight: 800; color: var(--color-dark); margin-top: 8px;">Order & Curriculum Inquiries</h2>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item active">
+                        <div class="faq-question">
+                            <span>How are these materials aligned with NEP 2020?</span>
+                            <span class="arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            Our materials are co-authored with certified heritage education specialists to align with NEP 2020 Arts-Integrated Learning guidelines (clauses 4.14–4.18), combining experiential handcraft with regional geography, social history, and ecological awareness.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Do purchase proceeds support indigenous master artisans?</span>
+                            <span class="arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            Yes. Exactly 15% of all educational sales proceeds go into the Avishkar Tribal Heritage Fund, providing direct honorariums, tools, and pigment stipends to indigenous artist guilds across Gujarat, Madhya Pradesh, Odisha, Maharashtra, and Bihar.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What age groups are these educational kits suitable for?</span>
+                            <span class="arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            Our flashcards, drawing books, and storytelling cards are calibrated for learners from ages 6 through adult. The Teacher & Parent Manual provides differentiated lesson plans specifically divided into Primary (Grades 1–5), Middle (Grades 6–8), and Secondary (Grades 9–12) levels.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What are the domestic delivery timelines and return policies?</span>
+                            <span class="arrow">▼</span>
+                        </div>
+                        <div class="faq-answer">
+                            Orders are dispatched within 24–48 business hours via insured courier. Delivery takes 3–5 working days across major Indian metros and 5–7 days for tier-2/tier-3 cities. We provide a 15-day 100% satisfaction replacement guarantee on all classroom publications.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Slide-Out Shopping Cart Drawer -->
+    <div class="cart-drawer-backdrop" id="cart-drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+        <div class="cart-drawer">
+            <div class="cart-header">
+                <h3 id="cart-drawer-title">🛒 Your Heritage Cart (<span class="cart-badge-count">0</span>)</h3>
+                <button type="button" class="cart-close-btn" id="cart-close-btn" aria-label="Close cart">&times;</button>
+            </div>
+
+            <div class="cart-items-container" id="cart-items-container">
+                <!-- Cart items dynamically rendered here -->
+            </div>
+
+            <div class="cart-footer">
+                <div class="cart-promo-row">
+                    <input type="text" id="cart-promo-input" placeholder="Promo code (e.g. CLASSROOM15)" aria-label="Promo code">
+                    <button type="button" id="cart-promo-btn">Apply</button>
+                </div>
+
+                <div class="cart-summary-row">
+                    <span>Subtotal:</span>
+                    <strong id="cart-subtotal">₹0</strong>
+                </div>
+
+                <div class="cart-summary-row" id="cart-discount-row" style="display: none; color: #15803d;">
+                    <span>Discount:</span>
+                    <strong id="cart-discount-val">-₹0</strong>
+                </div>
+
+                <div class="cart-summary-row">
+                    <span>Shipping:</span>
+                    <span id="cart-shipping">₹0</span>
+                </div>
+
+                <div class="cart-total-row">
+                    <span>Total Amount:</span>
+                    <span id="cart-total" style="color: var(--color-primary);">₹0</span>
+                </div>
+
+                <button type="button" class="cart-checkout-btn" id="cart-checkout-btn">
+                    🔒 Proceed to Secure Checkout
+                </button>
+                <p style="text-align: center; font-size: 0.78rem; color: var(--color-muted); margin: 8px 0 0 0;">
+                    🛡️ 256-Bit SSL Encrypted • GST Compliant Invoicing
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="store-modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+        <div class="store-modal-content">
+            <div class="store-modal-header">
+                <h3 id="checkout-modal-title">📦 Complete Your Order</h3>
+                <button type="button" class="cart-close-btn store-modal-close" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="store-modal-body">
+                <form id="checkout-form">
+                    <div class="form-group">
+                        <label for="cust-name">Full Name *</label>
+                        <input type="text" id="cust-name" required placeholder="e.g. Sunita Sharma">
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-email">Email Address *</label>
+                        <input type="email" id="cust-email" required placeholder="sunita@school.edu.in">
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-phone">Contact Phone Number *</label>
+                        <input type="tel" id="cust-phone" required placeholder="+91 98765 43210">
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-institution">School / Institution Name (Optional)</label>
+                        <input type="text" id="cust-institution" placeholder="e.g. Delhi Public School">
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-address">Shipping Address *</label>
+                        <textarea id="cust-address" rows="3" required placeholder="Street address, City, State, PIN Code"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-payment">Payment Method</label>
+                        <select id="cust-payment">
+                            <option value="upi">UPI / QR Code (Google Pay, PhonePe, Paytm)</option>
+                            <option value="card">Credit / Debit Card (Visa, MasterCard, RuPay)</option>
+                            <option value="netbanking">Net Banking (All Major Indian Banks)</option>
+                            <option value="school_po">Institutional Purchase Order (Schools/Colleges)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="cart-checkout-btn" style="margin-top: 20px;">
+                        🎉 Confirm & Place Simulated Order
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Success Celebration Modal -->
+    <div class="store-modal-backdrop" id="order-success-modal" role="dialog" aria-modal="true" aria-labelledby="order-success-title">
+        <div class="store-modal-content" style="text-align: center;">
+            <div class="store-modal-header" style="justify-content: flex-end;">
+                <button type="button" class="cart-close-btn store-modal-close" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="store-modal-body" style="padding: 20px 30px 40px;">
+                <div style="font-size: 4rem; margin-bottom: 16px;">🎉</div>
+                <h3 id="order-success-title" style="font-size: 1.8rem; color: #0f172a; margin-bottom: 8px;">Order Placed Successfully!</h3>
+                <p style="color: var(--color-muted); font-size: 1rem; line-height: 1.6; margin-bottom: 20px;">
+                    Thank you for empowering traditional folk art in education! Your simulated order reference is:
+                </p>
+                <div style="background: #f1f5f9; padding: 14px; border-radius: 12px; font-weight: 800; font-size: 1.3rem; letter-spacing: 1px; color: var(--color-primary); margin-bottom: 20px;" id="success-order-id">
+                    FC2C-784912
+                </div>
+                <p style="font-size: 0.92rem; color: var(--color-slate-light); margin-bottom: 26px;">
+                    A simulated confirmation invoice and tracking update will be dispatched to <strong id="success-order-email">your email</strong>.
+                </p>
+                <button type="button" class="btn btn-gold store-modal-close" style="padding: 12px 30px; border-radius: 8px; font-weight: 800; border: none; cursor: pointer;">
+                    Continue Browsing Store
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Institutional School Quote Modal -->
+    <div class="store-modal-backdrop" id="school-quote-modal" role="dialog" aria-modal="true" aria-labelledby="school-modal-title">
+        <div class="store-modal-content">
+            <div class="store-modal-header">
+                <h3 id="school-modal-title">🏛️ Institutional Quote & Sample Request</h3>
+                <button type="button" class="cart-close-btn store-modal-close" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="store-modal-body">
+                <form id="school-quote-form">
+                    <div class="form-group">
+                        <label for="quote-school">School / University / Organization *</label>
+                        <input type="text" id="quote-school" required placeholder="e.g. Modern Heritage Academy">
+                    </div>
+                    <div class="form-group">
+                        <label for="quote-contact">Contact Person & Designation *</label>
+                        <input type="text" id="quote-contact" required placeholder="e.g. Rajesh Kumar (Art Coordinator)">
+                    </div>
+                    <div class="form-group">
+                        <label for="quote-email">Official Institutional Email *</label>
+                        <input type="email" id="quote-email" required placeholder="arts@school.edu">
+                    </div>
+                    <div class="form-group">
+                        <label for="quote-phone">Direct Contact Number *</label>
+                        <input type="tel" id="quote-phone" required placeholder="+91 98765 00000">
+                    </div>
+                    <div class="form-group">
+                        <label for="quote-kits">Estimated Kit Quantity</label>
+                        <select id="quote-kits">
+                            <option value="10-49">10 – 49 Kits (15% Bulk Discount)</option>
+                            <option value="50-199">50 – 199 Kits (25% Bulk Discount)</option>
+                            <option value="200+">200+ Kits (35% Bulk Discount + Free Teacher Training)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="quote-notes">Specific Requirements or Targeted Art Forms</label>
+                        <textarea id="quote-notes" rows="3" placeholder="Tell us about your grade levels, curriculum integration goals, or specific regions..."></textarea>
+                    </div>
+                    <button type="submit" class="cart-checkout-btn" style="margin-top: 16px;">
+                        📤 Submit Institutional Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Global Toast Notification -->
+    <div class="store-toast" id="store-toast">
+        Item added to cart!
+    </div>
+
+    <!-- Standard Heritage Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🎨 From Canvas To Classroom</h3>
+                    <p>A flagship Avishkar Research & Innovation initiative dedicated to preserving, digitizing, and democratizing India's folk and tribal art forms for global classrooms and collectors.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Learning Hub</h4>
+                    <ul>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="art-library.html">Art Library (20 Forms)</a></li>
+                        <li><a href="tutorials.html">Drawing Tutorials</a></li>
+                        <li><a href="animations.html">Animated Stories</a></li>
+                        <li><a href="map.html">Interactive Map</a></li>
+                    <li><a href="sdg-initiatives.html">SDG & Govt Initiatives</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Artisan Network & Store</h4>
+                    <ul>
+                        <li><a href="art-store.html">Our Educational Collection</a></li>
+                        <li><a href="artist.html">Fair-Trade Marketplace</a></li>
+                        <li><a href="artist.html">Meet Master Artists</a></li>
+                        <li><a href="symbols.html">Indigenous Symbol Library</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>National Affiliations</h4>
+                    <div class="quick-links-grid">
+                        <a href="https://indiaculture.gov.in" target="_blank" class="quick-link-item">
+                            <div class="link-logo ministry-logo">🏛️</div>
+                            <span>Ministry of Culture</span>
+                        </a>
+                        <a href="https://www.unesco.org/en/culture" target="_blank" class="quick-link-item">
+                            <div class="link-logo unesco-logo">🌐</div>
+                            <span>UNESCO Living Heritage</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024–2026 From Canvas To Classroom. All rights reserved. | Avishkar Research Initiative</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/exhibition-audio-zoom.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/api.js"></script>
+    <script>
+      // ── Checkout form ──────────────────────────────────────────────────────
+      document.getElementById('checkout-form').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const btn = this.querySelector('button[type="submit"]');
+        setFormLoading(btn, true);
+
+        // Collect cart from store.js global (if available) or fall back to empty
+        const cartItems = (typeof window.cart !== 'undefined' && window.cart.length)
+          ? window.cart.map(i => ({ name: i.name, price: i.price, qty: i.qty || 1 }))
+          : [{ name: 'General Art Order', price: 0, qty: 1 }];
+        const total = cartItems.reduce((s, i) => s + i.price * i.qty, 0);
+
+        // Parse address field (single textarea) into structured fields
+        const rawAddress = document.getElementById('cust-address').value;
+        const paymentVal = document.getElementById('cust-payment').value;
+        const normalizedPayment = ['cod','upi','card','netbanking'].includes(paymentVal) ? paymentVal : 'upi';
+
+        try {
+          const result = await apiPost('/orders', {
+            buyerName: document.getElementById('cust-name').value,
+            email:     document.getElementById('cust-email').value,
+            phone:     document.getElementById('cust-phone').value,
+            address: { line1: rawAddress, city: 'India', pincode: '000000' },
+            paymentMethod: normalizedPayment,
+            items: cartItems,
+            totalAmount: total,
+          });
+          // Show the success modal that already exists in the page
+          document.getElementById('success-order-id').textContent = result.orderId || 'FC2C-' + Math.floor(Math.random()*900000+100000);
+          document.getElementById('success-order-email').textContent = document.getElementById('cust-email').value;
+          // Store orderToken for tracking
+          if (result.orderToken) localStorage.setItem('lastOrderToken', result.orderToken);
+          document.getElementById('order-success-modal').classList.add('active');
+          document.getElementById('checkout-modal').classList.remove('active');
+          this.reset();
+        } catch (err) {
+          showFormMessage(this, err.message || 'Order failed. Please try again.', 'error');
+        } finally {
+          setFormLoading(btn, false);
+        }
+      });
+
+      // ── School quote form ──────────────────────────────────────────────────
+      document.getElementById('school-quote-form').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const btn = this.querySelector('button[type="submit"]');
+        setFormLoading(btn, true);
+        try {
+          const result = await apiPost('/enquiries', {
+            buyerName:       document.getElementById('quote-contact').value,
+            email:           document.getElementById('quote-email').value,
+            phone:           document.getElementById('quote-phone').value,
+            artworkInterest: document.getElementById('quote-school').value + ' — Kits: ' + document.getElementById('quote-kits').value,
+            message:         document.getElementById('quote-notes').value,
+          });
+          showFormMessage(this, result.message || 'Quote request submitted!', 'success');
+          this.reset();
+        } catch (err) {
+          showFormMessage(this, err.message || 'Submission failed. Please try again.', 'error');
+        } finally {
+          setFormLoading(btn, false);
+        }
+      });
+    </script>
+</body>
+</html>

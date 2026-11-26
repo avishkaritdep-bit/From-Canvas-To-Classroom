@@ -1,0 +1,1518 @@
+/* ========================================================
+   From Canvas To Classroom - Artist & Marketplace CSS
+   ======================================================== */
+
+:root {
+    --artist-primary: #e53e3e;
+    --artist-primary-dark: #c53030;
+    --artist-primary-light: #fed7d7;
+    --artist-secondary: #dd6b20;
+    --artist-accent: #d69e2e;
+    --artist-purple: #805ad5;
+    --artist-text: #2d3748;
+    --artist-text-muted: #718096;
+    --artist-bg: #f7fafc;
+    --artist-card-bg: #ffffff;
+    --artist-border: #e2e8f0;
+    --artist-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+    --artist-shadow-hover: 0 20px 35px -5px rgba(229, 62, 62, 0.15), 0 10px 15px -5px rgba(0, 0, 0, 0.08);
+}
+
+/* Page Header */
+.artist-hero-header {
+    background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+    color: white;
+    padding: 3rem 0 2rem;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 4px solid var(--artist-primary);
+}
+
+.artist-hero-header::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle at 15% 50%, rgba(229, 62, 62, 0.25) 0%, transparent 45%),
+                radial-gradient(circle at 85% 30%, rgba(221, 107, 32, 0.2) 0%, transparent 45%);
+    pointer-events: none;
+}
+
+.artist-header-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.artist-badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(229, 62, 62, 0.2);
+    color: #feb2b2;
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(229, 62, 62, 0.4);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.artist-hero-header h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+    background: linear-gradient(135deg, #ffffff 40%, #fed7d7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.artist-hero-header p {
+    font-size: 1.15rem;
+    color: #cbd5e0;
+    line-height: 1.6;
+}
+
+/* ========================================================
+   Sub-Navigation Tabs Bar (6 Tabs)
+   ======================================================== */
+.artist-nav-tabs-wrapper {
+    background: #ffffff;
+    border-bottom: 1px solid var(--artist-border);
+    position: sticky;
+    top: 72px;
+    z-index: 99;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.artist-nav-tabs {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+
+.artist-nav-tabs::-webkit-scrollbar {
+    height: 4px;
+}
+.artist-nav-tabs::-webkit-scrollbar-thumb {
+    background: #cbd5e0;
+    border-radius: 4px;
+}
+
+.artist-tab-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #f7fafc;
+    color: #4a5568;
+    border: 1px solid var(--artist-border);
+    border-radius: 30px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.artist-tab-btn:hover {
+    background: var(--artist-primary-light);
+    color: var(--artist-primary);
+    border-color: #feb2b2;
+    transform: translateY(-2px);
+}
+
+.artist-tab-btn.active {
+    background: linear-gradient(135deg, var(--artist-primary) 0%, var(--artist-secondary) 100%);
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 4px 14px rgba(229, 62, 62, 0.35);
+}
+
+.artist-tab-btn .tab-icon {
+    font-size: 1.15rem;
+}
+
+/* Tab Panes Container */
+.artist-tab-pane {
+    display: none;
+    animation: fadeInTab 0.35s ease-out forwards;
+    padding: 2.5rem 0 4rem;
+}
+
+.artist-tab-pane.active {
+    display: block;
+}
+
+@keyframes fadeInTab {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================================================
+   TAB 1: Marketplace (Introduction & Featured Art)
+   ======================================================== */
+.marketplace-banner {
+    background: linear-gradient(135deg, #fff5f5 0%, #fffaf0 100%);
+    border-radius: 24px;
+    padding: 3.5rem 3rem;
+    border: 1px solid #fed7d7;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 3.5rem;
+    box-shadow: var(--artist-shadow);
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.marketplace-banner::after {
+    content: '🎨';
+    position: absolute;
+    right: -20px;
+    bottom: -30px;
+    font-size: 14rem;
+    opacity: 0.06;
+    pointer-events: none;
+}
+
+.banner-eyebrow {
+    color: var(--artist-primary);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 0.6rem;
+}
+
+.banner-title {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: #1a202c;
+    line-height: 1.25;
+    margin-bottom: 1.2rem;
+}
+
+.banner-title span {
+    color: var(--artist-primary);
+}
+
+.banner-desc {
+    font-size: 1.1rem;
+    color: #4a5568;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+.banner-cta-group {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn-primary-art {
+    background: linear-gradient(135deg, var(--artist-primary) 0%, var(--artist-secondary) 100%);
+    color: white;
+    padding: 0.9rem 2rem;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(229, 62, 62, 0.35);
+    transition: all 0.3s ease;
+}
+
+.btn-primary-art:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(229, 62, 62, 0.45);
+    color: white;
+}
+
+.btn-secondary-art {
+    background: white;
+    color: var(--artist-primary);
+    padding: 0.9rem 2rem;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1rem;
+    border: 2px solid var(--artist-primary);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary-art:hover {
+    background: var(--artist-primary-light);
+    transform: translateY(-3px);
+}
+
+.banner-visual {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    position: relative;
+}
+
+.banner-visual-card {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    border: 3px solid white;
+    transition: transform 0.3s ease;
+}
+
+.banner-visual-card:hover {
+    transform: scale(1.05) rotate(-1deg);
+}
+
+.banner-visual-card:nth-child(2) {
+    margin-top: 25px;
+}
+
+.banner-visual-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-visual-caption {
+    background: white;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #2d3748;
+    text-align: center;
+}
+
+/* Section Headings */
+.artist-section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1a202c;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.artist-section-subtitle {
+    font-size: 1.05rem;
+    color: var(--artist-text-muted);
+    margin-bottom: 2rem;
+}
+
+/* Featured Artworks Grid */
+.featured-art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.art-product-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--artist-border);
+    box-shadow: var(--artist-shadow);
+    transition: all 0.35s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.art-product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--artist-shadow-hover);
+    border-color: #feb2b2;
+}
+
+.art-product-thumb {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    background: #edf2f7;
+}
+
+.art-product-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.art-product-card:hover .art-product-thumb img {
+    transform: scale(1.08);
+}
+
+.art-badge-form {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(26, 32, 44, 0.85);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 12px;
+    backdrop-filter: blur(4px);
+}
+
+.art-badge-state {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(229, 62, 62, 0.9);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+.art-product-body {
+    padding: 1.4rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.art-product-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 0.35rem;
+    line-height: 1.35;
+}
+
+.art-product-artist {
+    font-size: 0.9rem;
+    color: var(--artist-text-muted);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.art-product-artist .verified-check {
+    color: #319795;
+    font-size: 0.95rem;
+}
+
+.art-product-footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--artist-border);
+}
+
+.art-product-price {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--artist-primary);
+}
+
+.art-product-price small {
+    font-size: 0.75rem;
+    color: var(--artist-text-muted);
+    font-weight: 500;
+    display: block;
+}
+
+.art-action-btn-sm {
+    background: #edf2f7;
+    color: #2d3748;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.art-action-btn-sm:hover {
+    background: var(--artist-primary);
+    color: white;
+}
+
+/* Featured Traditional Artists Grid */
+.featured-artists-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.artist-featured-card {
+    background: white;
+    border-radius: 22px;
+    padding: 2rem;
+    border: 1px solid var(--artist-border);
+    box-shadow: var(--artist-shadow);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.artist-featured-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--artist-shadow-hover);
+    border-color: #feb2b2;
+}
+
+.artist-card-header {
+    display: flex;
+    gap: 1.2rem;
+    align-items: center;
+    margin-bottom: 1.2rem;
+}
+
+.artist-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--artist-primary), var(--artist-secondary));
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    box-shadow: 0 6px 15px rgba(229, 62, 62, 0.3);
+    flex-shrink: 0;
+    border: 3px solid white;
+}
+
+.artist-name-group h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 2px;
+}
+
+.artist-location-tag {
+    font-size: 0.85rem;
+    color: var(--artist-text-muted);
+}
+
+.artist-spec-badge {
+    display: inline-block;
+    background: #feebc8;
+    color: #9c4221;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 12px;
+    margin-top: 4px;
+}
+
+.artist-journey-snippet {
+    font-size: 0.95rem;
+    color: #4a5568;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    flex: 1;
+}
+
+.artist-mini-gallery {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.artist-mini-gallery img {
+    width: 65px;
+    height: 65px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid #edf2f7;
+    transition: transform 0.2s;
+}
+
+.artist-mini-gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* Mission Section */
+.mission-container {
+    background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+    color: white;
+    border-radius: 24px;
+    padding: 3.5rem 3rem;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.mission-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+}
+
+.mission-header h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 0.8rem;
+    color: white;
+}
+
+.mission-header p {
+    color: #cbd5e0;
+    font-size: 1.1rem;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+}
+
+.mission-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    padding: 1.8rem;
+    transition: all 0.3s ease;
+}
+
+.mission-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-5px);
+    border-color: #feb2b2;
+}
+
+.mission-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.mission-item h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.6rem;
+}
+
+.mission-item p {
+    font-size: 0.95rem;
+    color: #a0aec0;
+    line-height: 1.6;
+}
+
+/* ========================================================
+   TAB 2: Explore Paintings (Search & Filter)
+   ======================================================== */
+.explore-controls-box {
+    background: white;
+    border-radius: 20px;
+    padding: 1.8rem 2rem;
+    border: 1px solid var(--artist-border);
+    box-shadow: var(--artist-shadow);
+    margin-bottom: 2.5rem;
+}
+
+.explore-search-bar {
+    position: relative;
+    margin-bottom: 1.2rem;
+}
+
+.explore-search-bar input {
+    width: 100%;
+    padding: 0.9rem 1.2rem 0.9rem 3rem;
+    border-radius: 30px;
+    border: 1.5px solid var(--artist-border);
+    font-size: 1rem;
+    background: #f7fafc;
+    color: #2d3748;
+    transition: all 0.25s ease;
+}
+
+.explore-search-bar input:focus {
+    outline: none;
+    border-color: var(--artist-primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(229, 62, 62, 0.15);
+}
+
+.explore-search-icon {
+    position: absolute;
+    left: 1.2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: #a0aec0;
+}
+
+.explore-filters-row {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.explore-filter-select {
+    padding: 0.65rem 1.2rem;
+    border-radius: 20px;
+    border: 1.5px solid var(--artist-border);
+    background: white;
+    color: #4a5568;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.explore-filter-select:focus {
+    outline: none;
+    border-color: var(--artist-primary);
+}
+
+.explore-results-count {
+    margin-left: auto;
+    font-size: 0.9rem;
+    color: var(--artist-text-muted);
+    font-weight: 600;
+}
+
+/* Explore Grid */
+.explore-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 2rem;
+}
+
+.explore-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--artist-border);
+    box-shadow: var(--artist-shadow);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.explore-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--artist-shadow-hover);
+    border-color: #feb2b2;
+}
+
+.explore-card-img-wrap {
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+    background: #edf2f7;
+    cursor: pointer;
+}
+
+.explore-card-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.explore-card:hover .explore-card-img-wrap img {
+    transform: scale(1.08);
+}
+
+.explore-card-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.25s ease;
+}
+
+.explore-card:hover .explore-card-overlay {
+    opacity: 1;
+}
+
+.quick-view-btn {
+    background: white;
+    color: #1a202c;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+
+.quick-view-btn:hover {
+    transform: scale(1.05);
+}
+
+.explore-card-info {
+    padding: 1.4rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.explore-tag-cluster {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 0.6rem;
+    flex-wrap: wrap;
+}
+
+.explore-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 8px;
+    background: #edf2f7;
+    color: #4a5568;
+}
+
+.explore-tag.state {
+    background: #fed7d7;
+    color: #c53030;
+}
+
+.explore-card-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 0.35rem;
+    line-height: 1.35;
+}
+
+.explore-card-artist {
+    font-size: 0.9rem;
+    color: var(--artist-text-muted);
+    margin-bottom: 1.2rem;
+}
+
+.explore-card-footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--artist-border);
+}
+
+.explore-price {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--artist-primary);
+}
+
+.btn-buy-enquiry {
+    background: linear-gradient(135deg, var(--artist-primary) 0%, var(--artist-secondary) 100%);
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(229, 62, 62, 0.25);
+}
+
+.btn-buy-enquiry:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(229, 62, 62, 0.4);
+}
+
+/* ========================================================
+   TAB 3: Meet the Artist (Profiles & Stories)
+   ======================================================== */
+.artist-story-profiles {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.artist-full-profile-card {
+    background: white;
+    border-radius: 24px;
+    border: 1px solid var(--artist-border);
+    box-shadow: var(--artist-shadow);
+    padding: 2.5rem;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 2.5rem;
+    align-items: start;
+    transition: transform 0.3s ease;
+}
+
+.artist-full-profile-card:hover {
+    border-color: #feb2b2;
+    box-shadow: var(--artist-shadow-hover);
+}
+
+.artist-left-col {
+    text-align: center;
+    background: #f7fafc;
+    border-radius: 18px;
+    padding: 1.8rem 1.2rem;
+    border: 1px solid var(--artist-border);
+}
+
+.artist-big-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: 0 auto 1.2rem;
+    background: linear-gradient(135deg, var(--artist-primary), var(--artist-secondary));
+    color: white;
+    font-size: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid white;
+    box-shadow: 0 8px 20px rgba(229, 62, 62, 0.25);
+}
+
+.artist-left-col h3 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #1a202c;
+    margin-bottom: 0.3rem;
+}
+
+.artist-location-pill {
+    font-size: 0.85rem;
+    color: #718096;
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.artist-badge-verified {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #e6fffa;
+    color: #234e52;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    border: 1px solid #b2f5ea;
+    margin-bottom: 1.2rem;
+}
+
+.btn-contact-artist {
+    width: 100%;
+    background: white;
+    color: var(--artist-primary);
+    border: 2px solid var(--artist-primary);
+    padding: 10px;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-contact-artist:hover {
+    background: var(--artist-primary);
+    color: white;
+}
+
+.artist-right-col h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+}
+
+.artist-spec-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.artist-spec-chip {
+    background: #fed7d7;
+    color: #9b2c2c;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+}
+
+.artist-journey-text {
+    font-size: 1.02rem;
+    color: #4a5568;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.artist-gallery-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #4a5568;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.8rem;
+}
+
+.artist-gallery-strip {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.artist-gallery-strip-item {
+    width: 90px;
+    height: 90px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid #e2e8f0;
+    cursor: pointer;
+    transition: transform 0.25s;
+}
+
+.artist-gallery-strip-item:hover {
+    transform: scale(1.08) rotate(1deg);
+    border-color: var(--artist-primary);
+}
+
+.artist-gallery-strip-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ========================================================
+   TAB 4: Sell your Art (Registration & Upload Workflow)
+   ======================================================== */
+.workflow-steps-road {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-bottom: 3.5rem;
+    position: relative;
+}
+
+.workflow-step-node {
+    background: white;
+    border: 1.5px solid var(--artist-border);
+    border-radius: 16px;
+    padding: 1.2rem 1rem;
+    text-align: center;
+    box-shadow: var(--artist-shadow);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.workflow-step-node:hover {
+    border-color: var(--artist-primary);
+    transform: translateY(-4px);
+}
+
+.workflow-step-number {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #edf2f7;
+    color: #4a5568;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.7rem;
+}
+
+.workflow-step-node.active .workflow-step-number {
+    background: var(--artist-primary);
+    color: white;
+}
+
+.workflow-step-node h5 {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #2d3748;
+    line-height: 1.3;
+}
+
+.artist-form-box {
+    background: white;
+    border-radius: 24px;
+    padding: 2.8rem;
+    border: 1px solid var(--artist-border);
+    box-shadow: var(--artist-shadow);
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.artist-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.form-full-span {
+    grid-column: span 2;
+}
+
+.art-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.art-form-group label {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.art-form-group input,
+.art-form-group select,
+.art-form-group textarea {
+    padding: 0.85rem 1.1rem;
+    border-radius: 12px;
+    border: 1.5px solid var(--artist-border);
+    font-size: 0.95rem;
+    color: #2d3748;
+    background: #f7fafc;
+    transition: all 0.2s;
+}
+
+.art-form-group input:focus,
+.art-form-group select:focus,
+.art-form-group textarea:focus {
+    outline: none;
+    background: white;
+    border-color: var(--artist-primary);
+    box-shadow: 0 0 0 3px rgba(229, 62, 62, 0.12);
+}
+
+/* ========================================================
+   TAB 5: Buy Artwork (Enquiry, Orders & Sample Upload Form)
+   ======================================================== */
+.buy-split-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.buy-card-container {
+    background: white;
+    border-radius: 24px;
+    padding: 2.5rem;
+    border: 1px solid var(--artist-border);
+    box-shadow: var(--artist-shadow);
+}
+
+.buy-card-header {
+    margin-bottom: 1.8rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--artist-border);
+}
+
+.buy-card-header h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1a202c;
+    margin-bottom: 0.3rem;
+}
+
+.buy-card-header p {
+    font-size: 0.92rem;
+    color: var(--artist-text-muted);
+}
+
+.upload-dropzone {
+    border: 2px dashed #cbd5e0;
+    border-radius: 16px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    background: #f7fafc;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.upload-dropzone:hover {
+    border-color: var(--artist-primary);
+    background: #fff5f5;
+}
+
+.upload-dropzone-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--artist-primary);
+}
+
+.upload-dropzone-note {
+    font-size: 0.8rem;
+    color: #a0aec0;
+    margin-top: 6px;
+}
+
+.system-notice-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #feebc8;
+    color: #9c4221;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 1.2rem 0;
+    border: 1px solid #fbd38d;
+}
+
+/* ========================================================
+   TAB 6: Artist Dashboard (Manage Paintings & Earnings)
+   ======================================================== */
+.dashboard-top-bar {
+    background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+    color: white;
+    border-radius: 22px;
+    padding: 2rem 2.5rem;
+    margin-bottom: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-user-info {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.dashboard-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--artist-primary), var(--artist-secondary));
+    color: white;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+.dashboard-user-meta h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-bottom: 2px;
+    color: white;
+}
+
+.dashboard-user-meta p {
+    font-size: 0.9rem;
+    color: #cbd5e0;
+}
+
+.dashboard-demo-tag {
+    background: rgba(229, 62, 62, 0.25);
+    color: #feb2b2;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border: 1px solid rgba(229, 62, 62, 0.5);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Metric Cards Grid */
+.dashboard-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.dash-stat-card {
+    background: white;
+    border-radius: 20px;
+    padding: 1.8rem;
+    border: 1px solid var(--artist-border);
+    box-shadow: var(--artist-shadow);
+    transition: all 0.3s ease;
+}
+
+.dash-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--artist-shadow-hover);
+    border-color: #feb2b2;
+}
+
+.dash-stat-icon {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+.dash-stat-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--artist-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.4rem;
+}
+
+.dash-stat-value {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #1a202c;
+    line-height: 1.1;
+}
+
+.dash-stat-sub {
+    font-size: 0.8rem;
+    color: #38a169;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+/* Dashboard Features Container */
+.dashboard-features-section {
+    background: white;
+    border-radius: 24px;
+    padding: 2.5rem;
+    border: 1px solid var(--artist-border);
+    box-shadow: var(--artist-shadow);
+}
+
+.dash-feature-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.8rem;
+    padding-bottom: 1rem;
+    border-bottom: 1.5px solid var(--artist-border);
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.dash-feature-header h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #1a202c;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dash-table-wrapper {
+    overflow-x: auto;
+}
+
+.dash-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.dash-data-table th {
+    text-align: left;
+    padding: 12px 16px;
+    background: #f7fafc;
+    color: #4a5568;
+    font-weight: 700;
+    border-bottom: 2px solid var(--artist-border);
+}
+
+.dash-data-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #edf2f7;
+    vertical-align: middle;
+}
+
+.dash-table-thumb {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.dash-status-pill {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.dash-status-pill.available {
+    background: #c6f6d5;
+    color: #22543d;
+}
+
+.dash-status-pill.sold {
+    background: #feebc8;
+    color: #744210;
+}
+
+.dash-status-pill.review {
+    background: #e9d8fd;
+    color: #553c9e;
+}
+
+.dash-action-btn {
+    background: none;
+    border: 1px solid var(--artist-border);
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.dash-action-btn:hover {
+    background: #edf2f7;
+    border-color: #cbd5e0;
+}
+
+/* ========================================================
+   Quick Preview / Enquiry Modal
+   ======================================================== */
+.art-modal-backdrop {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10001;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    padding: 1.5rem;
+}
+
+.art-modal-backdrop.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.art-modal-dialog {
+    background: white;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 750px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    animation: modalPop 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes modalPop {
+    from { transform: scale(0.92); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.art-modal-close-btn {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.1);
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    z-index: 10;
+}
+
+.art-modal-close-btn:hover {
+    background: var(--artist-primary);
+    color: white;
+    transform: rotate(90deg);
+}
+
+.art-modal-body {
+    padding: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .marketplace-banner {
+        grid-template-columns: 1fr;
+    }
+    .artist-full-profile-card {
+        grid-template-columns: 1fr;
+    }
+    .buy-split-grid {
+        grid-template-columns: 1fr;
+    }
+    .dashboard-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .workflow-steps-road {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .artist-hero-header h1 {
+        font-size: 2rem;
+    }
+    .banner-title {
+        font-size: 2rem;
+    }
+    .artist-form-grid {
+        grid-template-columns: 1fr;
+    }
+    .form-full-span {
+        grid-column: span 1;
+    }
+    .dashboard-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    .workflow-steps-road {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

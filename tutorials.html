@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Tutorials - From Canvas To Classroom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tutorials.css">
+    <link rel="stylesheet" href="css/exhibition-audio-zoom.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <h2>🎨 From Canvas To Classroom</h2>
+            </a>
+            <button class="nav-toggle" onclick="toggleMenu()" aria-label="Toggle Navigation">☰</button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="art-library.html">Art Library</a></li>
+                <li><a href="tutorials.html" class="active">Tutorials</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="animations.html">Animations</a></li>
+                <li><a href="artist.html">Artist</a></li>
+                <li><a href="art-store.html">Art Store</a></li>
+                <li><a href="sdg-initiatives.html">SDG & Govt</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="language" aria-label="Select Language">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="mr">मराठी</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <main style="margin-top: 72px;">
+        <section class="tutorials-header">
+            <div class="container">
+                <div class="tutorials-header-content">
+                    <div class="tutorials-badge">🎨 Experiential Classroom Workshop</div>
+                    <h1>Step-by-Step Art Tutorials</h1>
+                    <p>Learn ancestral drawing strokes, sacred geometry, and natural pigment recipes through hands-on guided lessons and studio video masterclasses.</p>
+                    
+                    <div class="difficulty-filter">
+                        <button class="filter-btn active" data-level="all">All Levels</button>
+                        <button class="filter-btn" data-level="beginner">Beginner Friendly</button>
+                        <button class="filter-btn" data-level="intermediate">Intermediate Techniques</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Video Masterclass Tutorial -->
+        <section class="featured-tutorial-section">
+            <div class="container">
+                <div class="masterclass-card">
+                    <div class="masterclass-video-box">
+                        <video controls playsinline preload="metadata" poster="images/thumbnails/warli_folkart.jpeg">
+                            <source src="tutorials/Warli art tutorial .mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                    </div>
+                    <div>
+                        <span class="masterclass-eyebrow">🎬 Featured Studio Video Class</span>
+                        <h2>Warli Tribal Art: Hands-on Canvas Tutorial</h2>
+                        <p>
+                            Follow along with this studio masterclass to master authentic Warli tribal painting—from preparing the geru red ochre grounding to drawing rhythmic stick figures, the Tarpa circle dance, and sacred flora using bamboo sprigs and rice dough.
+                        </p>
+                        <div class="masterclass-meta-pills">
+                            <span class="meta-pill">⏱️ Full Video Class</span>
+                            <span class="meta-pill">🎨 Rice Paste & Bamboo</span>
+                            <span class="meta-pill">🌾 Maharashtra Sahyadri Lore</span>
+                        </div>
+                        <a href="pdfs/warli-symbols.pdf" target="_blank" class="btn btn-gold">
+                            📥 Download Warli Symbols Guide (PDF)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Gond Tribal Art Video Masterclass -->
+                <div class="masterclass-card" style="margin-top: 2rem; border-color: rgba(16, 185, 129, 0.25);">
+                    <div class="masterclass-video-box">
+                        <video controls playsinline preload="metadata" poster="images/art_forms/gond.jpg">
+                            <source src="tutorials/Gond art tutorial.mp4" type="video/mp4">
+                            <source src="videos/Gond art tutorial.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                    </div>
+                    <div>
+                        <span class="masterclass-eyebrow" style="background: rgba(16, 185, 129, 0.25); color: #6ee7b7; border-color: rgba(16, 185, 129, 0.4);">🎬 Central India Tribal Masterclass</span>
+                        <h2>Gond Tribal Art: Dot & Line Pattern Masterclass</h2>
+                        <p>
+                            Follow along with this authentic Gond masterclass—learn to prepare natural earth grounds, draft sacred birds and tree-of-life silhouettes, and fill intricate textures using sacred dotting tools and ancestral line rhythms.
+                        </p>
+                        <div class="masterclass-meta-pills">
+                            <span class="meta-pill">⏱️ Full HD Video Class</span>
+                            <span class="meta-pill">🎨 Dotting Tools & Earth Pigments</span>
+                            <span class="meta-pill">🌳 Madhya Pradesh Forest Lore</span>
+                        </div>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="art-forms/gond.html" class="btn btn-gold" style="background: linear-gradient(135deg, #b91c1c, #ea580c); color: white; border: none;">
+                                📖 Explore Gond Art Library
+                            </a>
+                            <a href="pdfs/gond-symbols.pdf" target="_blank" class="btn btn-gold">
+                                📥 Download Gond Symbols Guide (PDF)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tutorials-grid">
+            <div class="container">
+                <div class="grid">
+                    <div class="tutorial-card" data-level="beginner">
+                        <div class="tutorial-image">
+                            <img src="images/art_forms/pithora.jpg" alt="Pithora Horse Tutorial">
+                            <div class="difficulty-badge beginner">Beginner</div>
+                        </div>
+                        <div class="tutorial-content">
+                            <h3>Pithora Horse Drawing</h3>
+                            <p>Learn to draw the sacred horse motif from Gujarat's Pithora art tradition</p>
+                            <div class="tutorial-meta">
+                                <span class="duration">⏱️ 30 mins</span>
+                                <span class="materials">🎨 Basic colors</span>
+                            </div>
+                            <div class="tutorial-steps">
+                                <span>6 Steps</span>
+                            </div>
+                            <a href="art-forms/pithora.html" class="start-tutorial">Start Tutorial</a>
+                        </div>
+                    </div>
+
+                    <div class="tutorial-card" data-level="beginner">
+                        <div class="tutorial-image">
+                            <img src="images/art_forms/gond.jpg" alt="Bhil Dot Patterns">
+                            <div class="difficulty-badge beginner">Beginner</div>
+                        </div>
+                        <div class="tutorial-content">
+                            <h3>Gond Dot Patterns</h3>
+                            <p>Master the traditional dot painting technique of central Indian tribal art</p>
+                            <div class="tutorial-meta">
+                                <span class="duration">⏱️ 25 mins</span>
+                                <span class="materials">🎨 Dot tools</span>
+                            </div>
+                            <div class="tutorial-steps">
+                                <span>7 Steps</span>
+                            </div>
+                            <div>
+                                <a href="art-forms/gond.html" class="start-tutorial">Start Tutorial</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tutorial-card" data-level="intermediate">
+                        <div class="tutorial-image">
+                            <img src="images/art_forms/cheriyal.jpg" alt="Cheriyal Face Drawing">
+                            <div class="difficulty-badge intermediate">Intermediate</div>
+                        </div>
+                        <div class="tutorial-content">
+                            <h3>Cheriyal Face Outlines</h3>
+                            <p>Draw expressive character faces from Telangana's scroll painting tradition</p>
+                            <div class="tutorial-meta">
+                                <span class="duration">⏱️ 45 mins</span>
+                                <span class="materials">🎨 Fine brushes</span>
+                            </div>
+                            <div class="tutorial-steps">
+                                <span>8 Steps</span>
+                            </div>
+                            <a href="art-forms/cheriyal.html" class="start-tutorial">Start Tutorial</a>
+                        </div>
+                    </div>
+
+                    <div class="tutorial-card" data-level="beginner">
+                        <div class="tutorial-image">
+                            <img src="images/thumbnails/manjusha_folkart.jpeg" alt="Manjusha Snake Motif">
+                            <div class="difficulty-badge beginner">Beginner</div>
+                        </div>
+                        <div class="tutorial-content">
+                            <h3>Manjusha Snake Motifs</h3>
+                            <p>Create the sacred snake patterns from Bihar's temple art tradition</p>
+                            <div class="tutorial-meta">
+                                <span class="duration">⏱️ 35 mins</span>
+                                <span class="materials">🎨 Natural colors</span>
+                            </div>
+                            <div class="tutorial-steps">
+                                <span>7 Steps</span>
+                            </div>
+                            <a href="art-forms/manjusha.html" class="start-tutorial">Start Tutorial</a>
+                        </div>
+                    </div>
+
+                    <div class="tutorial-card" data-level="intermediate">
+                        <div class="tutorial-image">
+                            <img src="images/art_forms/kalighat.jpg" alt="Potua Scroll Character">
+                            <div class="difficulty-badge intermediate">Intermediate</div>
+                        </div>
+                        <div class="tutorial-content">
+                            <h3>Potua & Kalighat Characters</h3>
+                            <p>Design storytelling characters from West Bengal's scroll painting art</p>
+                            <div class="tutorial-meta">
+                                <span class="duration">⏱️ 50 mins</span>
+                                <span class="materials">🎨 Scroll paper</span>
+                            </div>
+                            <div class="tutorial-steps">
+                                <span>9 Steps</span>
+                            </div>
+                            <a href="art-forms/kalighat.html" class="start-tutorial">Start Tutorial</a>
+                        </div>
+                    </div>
+
+                    <div class="tutorial-card" data-level="beginner">
+                        <div class="tutorial-image">
+                            <img src="images/thumbnails/warli_folkart.jpeg" alt="Warli Dancing Figures">
+                            <div class="difficulty-badge beginner">Beginner</div>
+                        </div>
+                        <div class="tutorial-content">
+                            <h3>Warli Dancing Figures</h3>
+                            <p>Draw traditional dance poses and community circle patterns from Warli tribal art</p>
+                            <div class="tutorial-meta">
+                                <span class="duration">⏱️ 40 mins</span>
+                                <span class="materials">🎨 Earth colors</span>
+                            </div>
+                            <div class="tutorial-steps">
+                                <span>6 Steps</span>
+                            </div>
+                            <a href="art-forms/warli.html" class="start-tutorial">Start Tutorial</a>
+                        </div>
+                    </div>
+
+                    <div class="tutorial-card" data-level="intermediate">
+                        <div class="tutorial-image">
+                            <img src="images/art_forms/kangra.jpg" alt="Kangra Floral Borders">
+                            <div class="difficulty-badge intermediate">Intermediate</div>
+                        </div>
+                        <div class="tutorial-content">
+                            <h3>Kangra Floral Borders</h3>
+                            <p>Create delicate floral patterns from Himachal's miniature painting style</p>
+                            <div class="tutorial-meta">
+                                <span class="duration">⏱️ 55 mins</span>
+                                <span class="materials">🎨 Fine brushes</span>
+                            </div>
+                            <div class="tutorial-steps">
+                                <span>10 Steps</span>
+                            </div>
+                            <a href="art-forms/kangra.html" class="start-tutorial">Start Tutorial</a>
+                        </div>
+                    </div>
+
+                    <div class="tutorial-card" data-level="intermediate">
+                        <div class="tutorial-image">
+                            <img src="images/art_forms/pahari.jpg" alt="Pahari Miniature Outline">
+                            <div class="difficulty-badge intermediate">Intermediate</div>
+                        </div>
+                        <div class="tutorial-content">
+                            <h3>Pahari Miniature Outlines</h3>
+                            <p>Learn the basic structure of mountain-inspired miniature paintings</p>
+                            <div class="tutorial-meta">
+                                <span class="duration">⏱️ 60 mins</span>
+                                <span class="materials">🎨 Miniature tools</span>
+                            </div>
+                            <div class="tutorial-steps">
+                                <span>12 Steps</span>
+                            </div>
+                            <a href="art-forms/pahari.html" class="start-tutorial">Start Tutorial</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="practice-resources">
+            <div class="container">
+                <div class="practice-header">
+                    <span class="practice-badge">📥 Downloadable Classroom Materials</span>
+                    <h2>Practice Resources</h2>
+                    <p>Authentic printable worksheets, motif breakdown charts, and symbol reference guides for students, teachers, and traditional art enthusiasts.</p>
+                </div>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="resource-icon">📄</div>
+                        <span class="resource-badge">PDF Worksheet</span>
+                        <h3>Manjusha Symbols Guide</h3>
+                        <p>Download and print authentic Angika sacred motifs worksheet</p>
+                        <a href="pdfs/manjusha-symbols.pdf" target="_blank" class="resource-link">
+                            <span>Download PDF</span>
+                            <span class="btn-arrow">↓</span>
+                        </a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">🎨</div>
+                        <span class="resource-badge">Visual Guide</span>
+                        <h3>Madhubani Symbols Guide</h3>
+                        <p>Complete Mithila visual language, fertility and nature motifs</p>
+                        <a href="pdfs/madhubani-symbols.pdf" target="_blank" class="resource-link">
+                            <span>View Guide</span>
+                            <span class="btn-arrow">→</span>
+                        </a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="resource-icon">🖌️</div>
+                        <span class="resource-badge">Iconography Guide</span>
+                        <h3>Pattachitra Symbols Guide</h3>
+                        <p>Chitrakar iconographic traditions, floral borders & deities</p>
+                        <a href="pdfs/pattachitra-symbols.pdf" target="_blank" class="resource-link">
+                            <span>Get Guide</span>
+                            <span class="btn-arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🎨 From Canvas To Classroom</h3>
+                    <p>A flagship Avishkar Research & Innovation initiative dedicated to preserving, digitizing, and democratizing India's folk and tribal art forms for global classrooms and collectors.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Learning Hub</h4>
+                    <ul>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="art-library.html">Art Library (20 Forms)</a></li>
+                        <li><a href="tutorials.html">Drawing Tutorials</a></li>
+                        <li><a href="animations.html">Animated Stories</a></li>
+                        <li><a href="map.html">Interactive Map</a></li>
+                    <li><a href="sdg-initiatives.html">SDG & Govt Initiatives</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Artisan Network</h4>
+                    <ul>
+                        <li><a href="artist.html">Fair-Trade Marketplace</a></li>
+                        <li><a href="artist.html">Meet Master Artists</a></li>
+                        <li><a href="artist.html">Sell Your Art</a></li>
+                        <li><a href="symbols.html">Indigenous Symbol Library</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>National Affiliations</h4>
+                    <div class="quick-links-grid">
+                        <a href="#" class="quick-link-item" onclick="openModal('ministry')">
+                            <div class="link-logo ministry-logo">🏛️</div>
+                            <span>Ministry of Culture</span>
+                        </a>
+                        <a href="#" class="quick-link-item" onclick="openModal('unesco')">
+                            <div class="link-logo unesco-logo">🌍</div>
+                            <span>UNESCO Living Heritage</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024–2026 From Canvas To Classroom. All rights reserved. | Avishkar Research Initiative</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick Links Modals -->
+    <div id="ministry-modal" class="link-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('ministry')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-logo ministry-logo">🏛️</div>
+                <h3>Ministry of Culture, Government of India</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>Official national body for culture, arts preservation, promotion, and policy in India</strong></p>
+                <p>The Ministry of Culture is responsible for preservation and promotion of art and culture in the country.</p>
+                <ul>
+                    <li>Heritage and monument preservation</li>
+                    <li>Cultural policy formulation</li>
+                    <li>Arts and crafts promotion</li>
+                    <li>Cultural education initiatives</li>
+                </ul>
+                <a href="https://culture.gov.in/" target="_blank" class="external-link">Visit Official Website →</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="unesco-modal" class="link-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('unesco')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-logo unesco-logo">🌍</div>
+                <h3>UNESCO – Culture Section</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>Global United Nations organization promoting culture and heritage worldwide</strong></p>
+                <p>UNESCO works to protect cultural diversity and support creative industries globally.</p>
+                <ul>
+                    <li>World Heritage Site protection</li>
+                    <li>Cultural diversity promotion</li>
+                    <li>Creative economy development</li>
+                    <li>International cultural cooperation</li>
+                </ul>
+                <a href="https://www.unesco.org/en/culture" target="_blank" class="external-link">Visit UNESCO Culture →</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="heritage-modal" class="link-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('heritage')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-logo heritage-logo">🎭</div>
+                <h3>UNESCO Intangible Cultural Heritage</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>UNESCO portal for safeguarding living cultural practices and arts expressions</strong></p>
+                <p>Focuses on protecting traditional knowledge, oral traditions, and performing arts.</p>
+                <ul>
+                    <li>Traditional arts and crafts</li>
+                    <li>Oral traditions and expressions</li>
+                    <li>Performing arts preservation</li>
+                    <li>Social practices and rituals</li>
+                </ul>
+                <a href="https://www.unesco.org/en/intangible-cultural-heritage" target="_blank" class="external-link">Visit Heritage Portal →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(type) {
+            document.getElementById(type + '-modal').style.display = 'flex';
+        }
+        
+        function closeModal(type) {
+            document.getElementById(type + '-modal').style.display = 'none';
+        }
+        
+        window.onclick = function(event) {
+            if (event.target.classList.contains('link-modal')) {
+                event.target.style.display = 'none';
+            }
+        }
+
+        // Difficulty level filter
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.difficulty-filter .filter-btn');
+            const cards = document.querySelectorAll('.tutorial-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    const level = this.getAttribute('data-level');
+
+                    cards.forEach(card => {
+                        if (level === 'all' || card.getAttribute('data-level') === level) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+    <script src="js/main.js"></script>
+    <script src="js/exhibition-audio-zoom.js"></script>
+</body>
+</html>

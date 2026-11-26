@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Canvas To Classroom - Digital Heritage</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/welcome-animation.css">
+    <link rel="stylesheet" href="css/exhibition-audio-zoom.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+</head>
+<body class="welcome-active">
+    <!-- Welcome Animation Overlay -->
+    <div class="welcome-overlay" id="welcome-overlay">
+        <div class="welcome-content">
+            <div class="welcome-logo">🎨</div>
+            <h1 class="welcome-title">From Canvas To Classroom</h1>
+            <p class="welcome-subtitle">Discover India's Rich Heritage</p>
+        </div>
+        <div class="art-burst"></div>
+        <div class="art-burst"></div>
+        <div class="art-burst"></div>
+        <div class="art-burst"></div>
+        <div class="art-burst"></div>
+    </div>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <h2>🎨 From Canvas To Classroom</h2>
+            </a>
+            <button class="nav-toggle" onclick="toggleMenu()" aria-label="Toggle Navigation">☰</button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="art-library.html">Art Library</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="animations.html">Animations</a></li>
+                <li><a href="artist.html">Artist</a></li>
+                <li><a href="art-store.html">Art Store</a></li>
+                <li><a href="sdg-initiatives.html">SDG & Govt</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="language" aria-label="Select Language">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="mr">मराठी</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-pill-badge">🏛️ Living Cultural Heritage of India</div>
+                <h1 class="hero-title">Connecting India's Folk & Tribal Art to the World</h1>
+                <p class="hero-subtitle">From ancient forest walls and sacred temple scrolls to interactive classrooms worldwide — preserving living traditions through digital innovation.</p>
+                
+                <div class="art-snippets">
+                    <a href="art-library.html" class="snippet-card">
+                        <img src="images/thumbnails/warli_folkart.jpeg" alt="Warli Art">
+                        <span>Warli</span>
+                    </a>
+                    <a href="art-library.html" class="snippet-card">
+                        <img src="images/thumbnails/manjusha_folkart.jpeg" alt="Manjusha Art">
+                        <span>Manjusha</span>
+                    </a>
+                    <a href="art-library.html" class="snippet-card">
+                        <img src="images/thumbnails/Pattachitra_folkart.jpeg" alt="Pattachitra Art">
+                        <span>Pattachitra</span>
+                    </a>
+                    <a href="art-library.html" class="snippet-card">
+                        <img src="images/thumbnails/pichwai_folkart.jpeg" alt="Pichwai Art">
+                        <span>Pichwai</span>
+                    </a>
+                    <a href="art-library.html" class="snippet-card">
+                        <img src="images/art_forms/pithora.jpg" alt="Pithora Art">
+                        <span>Pithora</span>
+                    </a>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="art-library.html" class="btn primary">🎨 Explore Art Forms</a>
+                    <a href="animations.html" class="btn secondary">🎬 Watch Animations</a>
+                    <button class="btn btn-gold" data-open-tour><span>🏛️</span> Curated Gallery Tour (Ambient Audio)</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Heritage Impact Stats Bar -->
+        <div class="container">
+            <div class="heritage-stats-bar">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">20+</div>
+                        <div class="stat-label">Traditional Art Forms Documented</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">12+</div>
+                        <div class="stat-label">Indian States & Tribal Regions</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Indian Languages (EN, HI, MR)</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Direct Fair-Trade Artisan Support</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Discovery Hub -->
+        <section class="quick-links">
+            <div class="container">
+                <div class="section-header-center">
+                    <span class="section-tag">Interactive Learning Hub</span>
+                    <h2>Discover India's Rich Heritage</h2>
+                    <p>Engage with ancestral techniques, master artisans, and sacred motifs through our multi-dimensional educational ecosystem.</p>
+                </div>
+
+                <div class="links-grid">
+                    <a href="art-library.html" class="link-card">
+                        <div class="icon">🎨</div>
+                        <h3>Art Library</h3>
+                        <p>Detailed documentation, high-res galleries, natural pigment recipes, and tribal histories for 20 master art forms.</p>
+                        <span class="card-cta">Browse 20 Masterworks →</span>
+                    </a>
+                    <a href="tutorials.html" class="link-card">
+                        <div class="icon">✏️</div>
+                        <h3>Step-by-Step Tutorials</h3>
+                        <p>Learn authentic drawing techniques, brushstrokes, and motif symbolism with studio video masterclasses.</p>
+                        <span class="card-cta">Start Hands-on Drawing →</span>
+                    </a>
+                    <a href="map.html" class="link-card">
+                        <div class="icon">🗺️</div>
+                        <h3>Interactive Map</h3>
+                        <p>Explore geographic origins across Indian states and trace how geography shapes tribal visual idioms.</p>
+                        <span class="card-cta">Explore State by State →</span>
+                    </a>
+                    <a href="artist.html" class="link-card">
+                        <div class="icon">👩‍🎨</div>
+                        <h3>Artist Hub & Marketplace</h3>
+                        <p>Meet verified traditional masters, discover paintings, register as an artisan, or place buy enquiries.</p>
+                        <span class="card-cta">Enter Marketplace →</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Masterpiece Showcase -->
+        <section class="featured-showcase-section">
+            <div class="container">
+                <div class="featured-showcase-card">
+                    <div class="showcase-media">
+                        <img src="images/thumbnails/warli_folkart.jpeg" alt="Warli Tarpa Dance Masterpiece">
+                        <span class="showcase-badge">Masterpiece of the Day</span>
+                    </div>
+                    <div class="showcase-content">
+                        <div style="margin-bottom: 8px;">
+                            <span class="vocab-audio-tag" data-word="warli">Warli 🔊</span>
+                            <span class="vocab-audio-tag" data-word="tarpa">Tarpa 🔊</span>
+                        </div>
+                        <h3>Tarpa Dance & The Sacred Circle of Life</h3>
+                        <p>
+                            Painted on mud-cowdung wash using bamboo sprigs and rice dough, the Warli spiral dance portrays human interconnectedness with Mother Earth. Villagers move in an unbroken circle echoing the cosmic rhythm of existence.
+                        </p>
+                        <div class="showcase-tags">
+                            <span class="showcase-tag">📍 Maharashtra</span>
+                            <span class="showcase-tag">🌾 Rice Paste on Geru</span>
+                            <span class="showcase-tag">📜 GI Registered</span>
+                            <span class="showcase-tag">🎵 Sacred Acoustic Lore</span>
+                        </div>
+                        <div class="showcase-actions">
+                            <button class="btn btn-gold" data-open-zoom="warli">🔍 Zoom 3x Texture</button>
+                            <a href="art-forms/warli.html" class="btn secondary">Read Full Heritage Dossier →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🎨 From Canvas To Classroom</h3>
+                    <p>A flagship Avishkar Research & Innovation initiative dedicated to preserving, digitizing, and democratizing India's folk and tribal art forms for global classrooms and collectors.</p>
+                    <div style="display: flex; gap: 10px; font-size: 0.82rem; color: #cbd5e1;">
+                        <span style="background: rgba(255,255,255,0.08); padding: 4px 10px; border-radius: 4px;">🏆 Avishkar Project</span>
+                        <span style="background: rgba(255,255,255,0.08); padding: 4px 10px; border-radius: 4px;">🏛️ Digital Heritage</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Learning Hub</h4>
+                    <ul>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="art-library.html">Art Library (20 Forms)</a></li>
+                        <li><a href="tutorials.html">Drawing Tutorials</a></li>
+                        <li><a href="animations.html">Animated Stories</a></li>
+                        <li><a href="map.html">Interactive Map</a></li>
+                    <li><a href="sdg-initiatives.html">SDG & Govt Initiatives</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Artisan Network</h4>
+                    <ul>
+                        <li><a href="artist.html">Fair-Trade Marketplace</a></li>
+                        <li><a href="artist.html">Meet Master Artists</a></li>
+                        <li><a href="artist.html">Sell Your Art (Registration)</a></li>
+                        <li><a href="artist.html">Artist Dashboard Demo</a></li>
+                        <li><a href="symbols.html">Indigenous Symbol Library</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>National Affiliations</h4>
+                    <div class="quick-links-grid">
+                        <a href="#" class="quick-link-item" onclick="openModal('ministry')">
+                            <div class="link-logo ministry-logo">🏛️</div>
+                            <span>Ministry of Culture</span>
+                        </a>
+                        <a href="#" class="quick-link-item" onclick="openModal('unesco')">
+                            <div class="link-logo unesco-logo">🌍</div>
+                            <span>UNESCO Living Heritage</span>
+                        </a>
+                        <a href="#" class="quick-link-item" onclick="openModal('heritage')">
+                            <div class="link-logo heritage-logo">🎭</div>
+                            <span>Intangible Heritage</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024–2026 From Canvas To Classroom. All rights reserved. | Avishkar Research Initiative</p>
+                <div>
+                    <a href="contact.html">Research Team & Credits</a> &bull;
+                    <a href="about.html">Methodology</a> &bull;
+                    <a href="contact.html">Institutional Collaboration</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick Links Modals -->
+    <div id="ministry-modal" class="link-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('ministry')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-logo ministry-logo">🏛️</div>
+                <h3>Ministry of Culture, Government of India</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>Official national body for culture, arts preservation, promotion, and policy in India</strong></p>
+                <p>The Ministry of Culture is responsible for preservation and promotion of art and culture in the country. It covers areas like heritage conservation, cultural education, performing arts, and creative sectors development.</p>
+                <ul>
+                    <li>Heritage and monument preservation</li>
+                    <li>Cultural policy formulation</li>
+                    <li>Arts and crafts promotion</li>
+                    <li>Cultural education initiatives</li>
+                </ul>
+                <a href="https://culture.gov.in/" target="_blank" class="external-link">Visit Official Website →</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="unesco-modal" class="link-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('unesco')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-logo unesco-logo">🌍</div>
+                <h3>UNESCO – Culture Section</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>Global United Nations organization promoting culture, heritage safeguarding, and creative sectors worldwide</strong></p>
+                <p>UNESCO works to protect and promote cultural diversity, safeguard heritage sites, and support creative industries globally through international cooperation and policy development.</p>
+                <ul>
+                    <li>World Heritage Site protection</li>
+                    <li>Cultural diversity promotion</li>
+                    <li>Creative economy development</li>
+                    <li>International cultural cooperation</li>
+                </ul>
+                <a href="https://www.unesco.org/en/culture" target="_blank" class="external-link">Visit UNESCO Culture →</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="heritage-modal" class="link-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('heritage')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-logo heritage-logo">🎭</div>
+                <h3>UNESCO Intangible Cultural Heritage</h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>Dedicated UNESCO portal focused on safeguarding living cultural practices and arts expressions</strong></p>
+                <p>This section focuses on protecting traditional knowledge, oral traditions, performing arts, social practices, and craftsmanship that communities recognize as part of their cultural heritage.</p>
+                <ul>
+                    <li>Traditional arts and crafts</li>
+                    <li>Oral traditions and expressions</li>
+                    <li>Performing arts preservation</li>
+                    <li>Social practices and rituals</li>
+                </ul>
+                <a href="https://www.unesco.org/en/intangible-cultural-heritage" target="_blank" class="external-link">Visit Heritage Portal →</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/exhibition-audio-zoom.js"></script>
+    <script>
+        // Welcome Animation Control
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(() => {
+                document.body.classList.remove('welcome-active');
+                document.getElementById('welcome-overlay').style.display = 'none';
+            }, 5500);
+        });
+        
+        function openModal(type) {
+            document.getElementById(type + '-modal').style.display = 'flex';
+        }
+        
+        function closeModal(type) {
+            document.getElementById(type + '-modal').style.display = 'none';
+        }
+        
+        function toggleMenu() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        }
+        
+        window.onclick = function(event) {
+            if (event.target.classList.contains('link-modal')) {
+                event.target.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>

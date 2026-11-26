@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Hub - From Canvas To Classroom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/exhibition-audio-zoom.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <h2>🎨 From Canvas To Classroom</h2>
+            </a>
+            <button class="nav-toggle" onclick="toggleMenu()" aria-label="Toggle Navigation">☰</button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="art-library.html">Art Library</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="animations.html" class="active">Animations</a></li>
+                <li><a href="artist.html">Artist</a></li>
+                <li><a href="art-store.html">Art Store</a></li>
+                <li><a href="sdg-initiatives.html">SDG & Govt</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="language" aria-label="Select Language">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="mr">मराठी</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <main style="margin-top: 72px;">
+        <section class="animations-header">
+            <div class="container">
+                <h1>Animation Hub</h1>
+                <p>Watch the creation process of traditional folk and tribal art forms</p>
+                
+                
+            </div>
+        </section>
+
+        <section class="featured-animation">
+            <div class="container">
+                <div class="featured-player">
+                    <div class="video-container" style="border-radius: 20px; overflow: hidden; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,0.4);">
+                        <video id="featured-video-player" controls playsinline preload="metadata" style="width: 100%; height: 400px; display: block; object-fit: contain; background: #000;" poster="images/art_forms/pithora.jpg">
+                            <source src="videos/Gond art tutorial.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                    </div>
+                    <div class="animation-info">
+                        <h2>Featured: Pithora Art</h2>
+                        <p>Experience the complete process of creating Pithora art, from preparing natural pigments to painting the final sacred horse motifs on mud walls.</p>
+                        <div class="animation-meta">
+                            <span>Duration: 8:30</span>
+                            <span>Language: Multilingual</span>
+                            <span>Community: Rathwa Tribe</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="animations-gallery">
+            <div class="container">
+                <h2>All Animations</h2>
+                <div class="animations-grid">
+                    <div class="animation-card" id="pithora-card"
+                    data-title="Pithora Art Animation"
+                    data-video="animations/pithora/Gond art tutorial.mp4">
+                        <div class="thumbnail" id="pithora-thumbnail">
+                            <img src="images/thumbnails/pithora-thumb.jpg" alt="Pithora Animation" id="pithora-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">8:30</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Pithora Art</h3>
+                            <p>Sacred wall paintings - Gujarat</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="animation-card" id="thangka-card"
+                    data-title="Thangka Art Animation"
+                    data-video="videos/Gond art tutorial.mp4">
+                        <div class="thumbnail" id="thangka-thumbnail">
+                            <img src="images/thumbnails/thangka-thumb.jpg" alt="Thangka Animation" id="thangka-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">12:15</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Thangka Art</h3>
+                            <p>Buddhist scroll paintings - Sikkim</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="animation-card" id="cheriyal-card"
+                    data-title="Cheriyal Art Animation"
+                    data-video="videos/Gond art tutorial.mp4">
+                        <div class="thumbnail" id="cheriyal-thumbnail">
+                            <img src="images/thumbnails/cheriyal-thumb.jpg" alt="Cheriyal Animation" id="cheriyal-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">10:45</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Cheriyal Scrolls</h3>
+                            <p>Narrative paintings - Telangana</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="animation-card" id="gond-card"
+                    data-title="Gond Art Animation"
+                    data-video="videos/Gond art tutorial.mp4">
+                        <div class="thumbnail" id="gond-thumbnail">
+                            <img src="images/thumbnails/bhil-thumb.jpg" alt="Gond Animation" id="gond-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">7:20</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Gond</h3>
+                            <p>Intricate patterns - Madhya Pradesh</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="animation-card" id="manjusha-card"
+                    data-title="Manjusha Art Animation"
+                    data-video="animations/pithora/warli_video.mp4">
+                        <div class="thumbnail" id="manjusha-thumbnail">
+                            <img src="images/thumbnails/manjusha_folkart.jpeg" alt="Manjusha Folk Art" id="manjusha-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">9:10</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Manjusha Art</h3>
+                            <p>Snake and bird motifs - Bihar</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="animation-card" id="kalighat-card"
+                    data-title="Kalighat Art Animation"
+                    data-video-hi="animations/Kalighat/kalighat_video.mp4">
+                        <div class="thumbnail" id="kalighat-thumbnail">
+                            <img src="images/thumbnails/potua-thumb.jpg" alt="Potua Animation" id="kalighat-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">3 Languages</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Kalighat</h3>
+                            <p>Bold painting - West Bengal</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="animation-card" id="warli-card" 
+                         data-title="Warli Art Animation"
+                         data-video-en="animations/warli/Warli English .mp4"
+                         data-video-hi="animations/warli/warli hindi .mp4"
+                         data-video-mr="animations/warli/Warli marathi .mp4">
+                        <div class="thumbnail" id="warli-thumbnail">
+                            <img src="images/thumbnails/warli_folkart.jpeg" alt="Warli Animation" id="warli-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">3 Languages</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Warli Art</h3>
+                            <p>Simple geometric figures - Maharashtra</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="animation-card" id="pichwai-card"
+                    data-title="Pichwai Art Animation"
+                    data-video="videos/Gond art tutorial.mp4">
+                        <div class="thumbnail" id="pichwai-thumbnail">
+                            <img src="images/thumbnails/pichwai_folkart.jpeg" alt="Pichwai Animation" id="pichwai-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">11:30</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Pichwai Art</h3>
+                            <p>Devotional paintings - Rajasthan</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="animation-card" id="saura-card"
+                    data-title="Saura Art Animation"
+                    data-video="videos/Gond art tutorial.mp4">
+                        <div class="thumbnail" id="saura-thumbnail">
+                            <img src="images/thumbnails/saura_folkart.jpeg" alt="Saura Animation" id="saura-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">8:45</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Saura Art</h3>
+                            <p>Ritualistic wall paintings - Odisha</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="animation-card" id="pattachitra-card"
+                    data-title="Pattachitra Art Animation"
+                    data-video-mr="animations/pattachitra/pattachitra_video.mp4">
+                        <div class="thumbnail" id="pattachitra-thumbnail">
+                            <img src="images/thumbnails/Pattachitra_folkart.jpeg" alt="Pattachitra Animation" id="pattachitra-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">10:20</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Pattachitra Art</h3>
+                            <p>Traditional cloth painting - Odisha</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="animation-card" id="kalamkari-card"
+                    data-title="Kalamkari Art Animation"
+                    data-video="videos/Gond art tutorial.mp4">
+                        <div class="thumbnail" id="kalamkari-thumbnail">
+                            <img src="images/art_forms/kalamkari.jpg" alt="Kalamkari Animation" id="kalamkari-photo">
+                            <div class="play-overlay">
+                                <div class="play-btn">▶️</div>
+                                <span class="duration">9:50</span>
+                            </div>
+                            <div class="card-lang-indicator">🌐 3 Languages</div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Kalamkari Art</h3>
+                            <p>Hand painted textiles - Andhra Pradesh</p>
+                            <div class="card-lang-tags">
+                                <span class="card-lang-tag">🇬🇧 English</span>
+                                <span class="card-lang-tag">🇮🇳 हिंदी</span>
+                                <span class="card-lang-tag">🚩 मराठी</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="behind-scenes">
+            <div class="container">
+                <h2>Behind the Scenes</h2>
+                <div class="bts-content">
+                    <div class="bts-text">
+                        <h3>How Traditional Art Was Animated</h3>
+                        <p>The animation process involves careful collaboration with traditional artists, ensuring cultural authenticity while making the art accessible through modern technology.</p>
+                        <ul>
+                            <li>Direct consultation with tribal communities</li>
+                            <li>Frame-by-frame animation of traditional techniques</li>
+                            <li>Multilingual narration by cultural experts</li>
+                            <li>Respectful representation of sacred practices</li>
+                        </ul>
+                    </div>
+                    <div class="bts-image">
+                        <img src="images/behind-scenes.jpg" alt="Animation Process">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Language Selection Modal -->
+        <div id="language-modal" class="lang-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lang-modal-title">
+            <div class="lang-modal-container">
+                <div class="lang-modal-header">
+                    <div>
+                        <h3 id="lang-modal-title" class="lang-modal-title">🎨 Select Video Language</h3>
+                        <p id="lang-modal-subtitle" class="lang-modal-subtitle">Choose narration language for Warli Art Animation</p>
+                    </div>
+                    <button type="button" class="lang-modal-close" id="lang-modal-close-btn" aria-label="Close language selector">&times;</button>
+                </div>
+                <div class="lang-options-list" id="lang-options-list">
+                    <button type="button" class="lang-choice-card" data-lang="en">
+                        <div class="lang-choice-icon">🇬🇧</div>
+                        <div class="lang-choice-info">
+                            <div class="lang-choice-name">English</div>
+                            <div class="lang-choice-desc">Watch with English narration & cultural explanation</div>
+                        </div>
+                        <div class="lang-choice-action">Play ▶</div>
+                    </button>
+                    <button type="button" class="lang-choice-card" data-lang="hi">
+                        <div class="lang-choice-icon">🇮🇳</div>
+                        <div class="lang-choice-info">
+                            <div class="lang-choice-name">हिंदी (Hindi)</div>
+                            <div class="lang-choice-desc">वारली लोककला निर्माण प्रक्रिया (हिंदी विवरण)</div>
+                        </div>
+                        <div class="lang-choice-action">Play ▶</div>
+                    </button>
+                    <button type="button" class="lang-choice-card" data-lang="mr">
+                        <div class="lang-choice-icon">🚩</div>
+                        <div class="lang-choice-info">
+                            <div class="lang-choice-name">मराठी (Marathi)</div>
+                            <div class="lang-choice-desc">वारली आदिवासी संस्कृती व कला (मराठी विवरण)</div>
+                        </div>
+                        <div class="lang-choice-action">Play ▶</div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video Modal Lightbox Player -->
+        <div id="video-modal" class="video-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-video-title">
+            <div class="video-modal-container">
+                <div class="video-modal-header">
+                    <h3 id="modal-video-title" class="video-modal-title">🎬 Manjusha Art Animation</h3>
+                    <button type="button" class="video-modal-close" id="modal-close-btn" aria-label="Close video player">&times;</button>
+                </div>
+                <!-- Dynamic Language Switcher inside Video Player -->
+                <div id="modal-lang-bar" class="modal-lang-bar" style="display: none;">
+                    <span class="modal-lang-label">🗣️ Audio Language:</span>
+                    <div class="modal-lang-buttons" id="modal-lang-buttons">
+                        <button type="button" class="lang-switch-btn" data-lang="en">🇬🇧 English</button>
+                        <button type="button" class="lang-switch-btn" data-lang="hi">🇮🇳 हिंदी</button>
+                        <button type="button" class="lang-switch-btn" data-lang="mr">🚩 मराठी</button>
+                    </div>
+                </div>
+                <div class="video-modal-body">
+                    <video id="modal-video-player" controls playsinline preload="metadata">
+                        <source src="videos/Gond art tutorial.mp4" type="video/mp4">
+                        Your browser does not support HTML5 video.
+                    </video>
+                </div>
+                <div class="video-modal-footer">
+                    <span id="modal-footer-text">Traditional Folk & Tribal Art Animation</span>
+                    <button type="button" class="modal-play-featured-btn" id="play-in-featured-btn">📺 Watch in Featured Player (Top)</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🎨 From Canvas To Classroom</h3>
+                    <p>A flagship Avishkar Research & Innovation initiative dedicated to preserving, digitizing, and democratizing India's folk and tribal art forms for global classrooms and collectors.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Learning Hub</h4>
+                    <ul>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="art-library.html">Art Library (20 Forms)</a></li>
+                        <li><a href="tutorials.html">Drawing Tutorials</a></li>
+                        <li><a href="animations.html">Animated Stories</a></li>
+                        <li><a href="map.html">Interactive Map</a></li>
+                    <li><a href="sdg-initiatives.html">SDG & Govt Initiatives</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Artisan Network</h4>
+                    <ul>
+                        <li><a href="artist.html">Fair-Trade Marketplace</a></li>
+                        <li><a href="artist.html">Meet Master Artists</a></li>
+                        <li><a href="artist.html">Sell Your Art</a></li>
+                        <li><a href="symbols.html">Indigenous Symbol Library</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>National Affiliations</h4>
+                    <div class="quick-links-grid">
+                        <a href="https://culture.gov.in/" target="_blank" class="quick-link-item">
+                            <div class="link-logo ministry-logo">🏛️</div>
+                            <span>Ministry of Culture</span>
+                        </a>
+                        <a href="https://www.unesco.org/en/culture" target="_blank" class="quick-link-item">
+                            <div class="link-logo unesco-logo">🌍</div>
+                            <span>UNESCO Living Heritage</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024–2026 From Canvas To Classroom. All rights reserved. | Avishkar Research Initiative</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/exhibition-audio-zoom.js"></script>
+</body>
+</html>

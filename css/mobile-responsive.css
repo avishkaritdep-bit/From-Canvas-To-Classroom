@@ -1,0 +1,378 @@
+/* ========================================================
+   From Canvas To Classroom - Mobile Responsive Override
+   Covers all pages: Artist, Tutorials, Store, Map, Animations
+   ======================================================== */
+
+/* ── Fix body padding for smaller navbar on mobile ── */
+@media (max-width: 768px) {
+    main[style*="margin-top: 72px"],
+    main[style*="margin-top:72px"] {
+        margin-top: 60px !important;
+    }
+}
+
+/* ── Artist / Marketplace Page ── */
+@media (max-width: 768px) {
+    .artist-hero-header {
+        padding: 2rem 0 1.5rem;
+    }
+    .artist-hero-header h1 {
+        font-size: 1.8rem;
+    }
+    .artist-hero-header p {
+        font-size: 0.95rem;
+    }
+    .artist-nav-tabs-wrapper {
+        top: 60px;
+    }
+    .artist-tab-btn {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+    }
+    .artist-tab-pane {
+        padding: 1.5rem 0 3rem;
+    }
+    .featured-artists-grid {
+        grid-template-columns: 1fr;
+    }
+    .art-products-grid {
+        grid-template-columns: 1fr;
+    }
+    .explore-gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    .mission-container {
+        padding: 2rem 1.2rem;
+        border-radius: 16px;
+    }
+    .mission-header h2 {
+        font-size: 1.7rem;
+    }
+    .artist-full-profile-card {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+    .artist-left-col {
+        padding: 1.2rem;
+    }
+    .buy-split-grid {
+        grid-template-columns: 1fr;
+    }
+    .buy-card-container {
+        padding: 1.5rem;
+    }
+    .workflow-steps-road {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    .artist-form-box {
+        padding: 1.5rem;
+    }
+    .artist-form-grid {
+        grid-template-columns: 1fr;
+    }
+    .form-full-span {
+        grid-column: span 1;
+    }
+    .dashboard-top-bar {
+        padding: 1.5rem;
+    }
+    .dashboard-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    .dashboard-features-section {
+        padding: 1.5rem;
+    }
+    .explore-controls-box {
+        padding: 1.2rem;
+    }
+    .explore-filters-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .explore-filter-select {
+        width: 100%;
+    }
+    .explore-results-count {
+        margin-left: 0;
+    }
+    .art-modal-body {
+        padding: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .artist-hero-header h1 {
+        font-size: 1.5rem;
+    }
+    .artist-tab-btn {
+        padding: 7px 12px;
+        font-size: 0.8rem;
+    }
+    .workflow-steps-road {
+        grid-template-columns: 1fr;
+    }
+    .dashboard-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    .dashboard-top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ── Tutorials Page ── */
+@media (max-width: 768px) {
+    .tutorials-header {
+        padding: 90px 0 50px;
+    }
+    .tutorials-header h1 {
+        font-size: 2rem;
+    }
+    .tutorials-header p {
+        font-size: 1rem;
+    }
+    .masterclass-card {
+        grid-template-columns: 1fr;
+        padding: 24px;
+        gap: 24px;
+    }
+    .masterclass-video-box video {
+        max-height: 240px;
+    }
+    .masterclass-content h2 {
+        font-size: 1.5rem;
+    }
+    .tutorials-grid,
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .tutorial-card {
+        padding: 20px;
+    }
+    .practice-resources {
+        padding: 50px 0 60px;
+    }
+    .practice-resources h2 {
+        font-size: 1.75rem;
+    }
+    .resources-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .resource-card {
+        padding: 24px 18px;
+    }
+    .featured-tutorial-section {
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .tutorials-header h1 {
+        font-size: 1.7rem;
+    }
+    .difficulty-filter {
+        gap: 8px;
+    }
+    .filter-btn {
+        padding: 7px 16px;
+        font-size: 0.85rem;
+    }
+}
+
+/* ── Art Store Page ── */
+@media (max-width: 768px) {
+    .store-header,
+    .store-hero {
+        padding: 90px 0 50px;
+    }
+    .store-header h1,
+    .store-hero h1 {
+        font-size: 2rem;
+    }
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .institutional-banner {
+        grid-template-columns: 1fr;
+        padding: 28px 20px;
+    }
+    .institutional-text h2 {
+        font-size: 1.7rem;
+    }
+    .bulk-tiers-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+    .institutional-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .institutional-actions .btn,
+    .institutional-actions a {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+    .store-controls-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    .store-search-box input {
+        width: 100%;
+    }
+    .product-card.featured-bundle {
+        grid-template-columns: 1fr;
+    }
+    .featured-bundle .product-image-box {
+        min-height: 220px;
+    }
+    .store-faq-section {
+        padding: 50px 0;
+    }
+    .faq-question {
+        font-size: 0.95rem;
+        padding: 14px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .store-header h1,
+    .store-hero h1 {
+        font-size: 1.7rem;
+    }
+    .bulk-tiers-grid {
+        grid-template-columns: 1fr;
+    }
+    .product-actions-row {
+        flex-wrap: wrap;
+    }
+    .btn-add-cart,
+    .btn-buy-now {
+        flex: unset;
+        width: 100%;
+    }
+    .store-toast {
+        right: 12px;
+        bottom: 16px;
+        font-size: 0.84rem;
+        padding: 10px 16px;
+    }
+}
+
+/* ── Map Page ── */
+@media (max-width: 768px) {
+    .map-container,
+    .map-wrapper,
+    #map {
+        height: 300px !important;
+    }
+    .map-header,
+    .map-hero {
+        padding: 90px 0 40px;
+    }
+    .map-header h1,
+    .map-hero h1 {
+        font-size: 2rem;
+    }
+    .map-info-panel {
+        position: static;
+        width: 100%;
+        max-height: unset;
+        margin-top: 16px;
+    }
+    .map-layout,
+    .map-split {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ── Animations Page ── */
+@media (max-width: 768px) {
+    .animations-header,
+    .animations-hero {
+        padding: 90px 0 50px;
+    }
+    .animations-header h1,
+    .animations-hero h1 {
+        font-size: 2rem;
+    }
+    .animations-grid,
+    .video-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .animation-card video,
+    .video-card video {
+        max-height: 220px;
+    }
+}
+
+/* ── SDG / Government Page ── */
+@media (max-width: 768px) {
+    .sdg-header,
+    .sdg-hero {
+        padding: 90px 0 50px;
+    }
+    .sdg-header h1,
+    .sdg-hero h1 {
+        font-size: 2rem;
+    }
+    .sdg-grid,
+    .sdg-cards-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .sdg-card,
+    .govt-card {
+        padding: 20px;
+    }
+    .govt-initiatives-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ── Global touch-friendly improvements ── */
+@media (max-width: 768px) {
+    /* Bigger touch targets */
+    button,
+    .btn,
+    a.btn,
+    .nav-menu a,
+    .filter-btn,
+    .artist-tab-btn {
+        min-height: 44px;
+    }
+
+    /* Prevent text overflow on small screens */
+    h1, h2, h3 {
+        word-break: break-word;
+        hyphens: auto;
+    }
+
+    /* Tables: horizontal scroll */
+    table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        max-width: 100%;
+    }
+
+    /* Images should never overflow */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* iframes (maps, videos) */
+    iframe {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive India Map - Folk & Tribal Art</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/map.css">
+    <link rel="stylesheet" href="css/exhibition-audio-zoom.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <h2>🎨 From Canvas To Classroom</h2>
+            </a>
+            <button class="nav-toggle" onclick="toggleMenu()" aria-label="Toggle Navigation">☰</button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="art-library.html">Art Library</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="map.html" class="active">Map</a></li>
+                <li><a href="animations.html">Animations</a></li>
+                <li><a href="artist.html">Artist</a></li>
+                <li><a href="art-store.html">Art Store</a></li>
+                <li><a href="sdg-initiatives.html">SDG & Govt</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="language" aria-label="Select Language">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="mr">मराठी</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <main style="margin-top: 72px;">
+        <section class="map-header">
+            <div class="container">
+                <div class="map-header-content">
+                    <div class="map-badge">🗺️ Spatial Cultural Cartography</div>
+                    <h1>Interactive Folk Art Map of India</h1>
+                    <p>Click on any pulsing state beacon across India to discover its traditional folk arts, tribal communities, sacred pigments, and living lore.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-container">
+            <div class="container">
+                <div class="map-wrapper">
+                    <div class="india-map">
+                        <!-- Clickable State Regions -->
+                        <div class="state-marker gujarat" data-state="gujarat">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Gujarat - Pithora</span>
+                        </div>
+                        
+                        <div class="state-marker sikkim" data-state="sikkim">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Sikkim - Thangka</span>
+                        </div>
+                        
+                        <div class="state-marker telangana" data-state="telangana">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Telangana - Cheriyal</span>
+                        </div>
+                        
+                        <div class="state-marker jharkhand" data-state="jharkhand">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Jharkhand - Paitkar</span>
+                        </div>
+                        
+                        <div class="state-marker karnataka" data-state="karnataka">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Karnataka - Mysore</span>
+                        </div>
+                        
+                        <div class="state-marker bihar" data-state="bihar">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Bihar - Manjusha</span>
+                        </div>
+                        
+                        <div class="state-marker kerala" data-state="kerala">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Kerala - Murals</span>
+                        </div>
+                        
+                        <div class="state-marker himachal-pradesh" data-state="himachal-pradesh">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">HP - Pahari</span>
+                        </div>
+                        
+                        <div class="state-marker maharashtra" data-state="maharashtra">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Maharashtra - Warli</span>
+                        </div>
+                        
+                        <div class="state-marker madhya-pradesh" data-state="madhya-pradesh">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">MP - Gond</span>
+                        </div>
+                        
+                        <div class="state-marker andhra-pradesh" data-state="andhra-pradesh">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">AP - Kalamkari</span>
+                        </div>
+                        
+                        <div class="state-marker west-bengal" data-state="west-bengal">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">WB - Kalighat</span>
+                        </div>
+                        
+                        <div class="state-marker odisha" data-state="odisha">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Odisha - Pattachitra</span>
+                        </div>
+                        
+                        <div class="state-marker rajasthan" data-state="rajasthan">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">Rajasthan - Phad</span>
+                        </div>
+                        
+                        <div class="state-marker tamil-nadu" data-state="tamil-nadu">
+                            <div class="marker-dot"></div>
+                            <span class="state-label">TN - Tanjore</span>
+                        </div>
+                        
+                        <!-- India Map Infographic -->
+                        <div class="map-infographic">
+                            <img src="images/india-map-infographic.jpg" alt="India Folk Art Map" class="india-map-image">
+                        </div>
+                    </div>
+                    
+                    <div class="map-legend">
+                        <h3>Art Forms by Region</h3>
+                        <div class="legend-items">
+                            <div class="legend-item">
+                                <div class="legend-color" style="background: #FF6B35;"></div>
+                                <span>Wall Paintings</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color" style="background: #4169E1;"></div>
+                                <span>Scroll Arts</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color" style="background: #228B22;"></div>
+                                <span>Miniature Paintings</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color" style="background: #DC143C;"></div>
+                                <span>Tribal Arts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <section class="regional-overview">
+            <div class="container">
+                <h2>Regional Art Distribution</h2>
+                <div class="regions-grid">
+                    <div class="region-card">
+                        <h3>Western India</h3>
+                        <div class="region-arts">
+                            <span class="art-tag">Pithora (Gujarat)</span>
+                        </div>
+                        <p>Sacred wall paintings with spiritual significance</p>
+                    </div>
+                    
+                    <div class="region-card">
+                        <h3>Eastern India</h3>
+                        <div class="region-arts">
+                            <span class="art-tag">Potua (West Bengal)</span>
+                            <span class="art-tag">Paitkar (Jharkhand)</span>
+                            <span class="art-tag">Santhal (Multi-state)</span>
+                        </div>
+                        <p>Rich tradition of scroll storytelling and tribal arts</p>
+                    </div>
+                    
+                    <div class="region-card">
+                        <h3>Central India</h3>
+                        <div class="region-arts">
+                            <span class="art-tag">Bhil (Madhya Pradesh)</span>
+                            <span class="art-tag">Manjusha (Bihar)</span>
+                        </div>
+                        <p>Dot paintings and temple art traditions</p>
+                    </div>
+                    
+                    <div class="region-card">
+                        <h3>Northern India</h3>
+                        <div class="region-arts">
+                            <span class="art-tag">Pahari (Himachal Pradesh)</span>
+                            <span class="art-tag">Kangra (Himachal Pradesh)</span>
+                            <span class="art-tag">Thangka (Sikkim)</span>
+                        </div>
+                        <p>Mountain-inspired miniatures and Buddhist art</p>
+                    </div>
+                    
+                    <div class="region-card">
+                        <h3>Southern India</h3>
+                        <div class="region-arts">
+                            <span class="art-tag">Cheriyal (Telangana)</span>
+                        </div>
+                        <p>Narrative scroll paintings with epic stories</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🎨 From Canvas To Classroom</h3>
+                    <p>A flagship Avishkar Research & Innovation initiative dedicated to preserving, digitizing, and democratizing India's folk and tribal art forms for global classrooms and collectors.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Learning Hub</h4>
+                    <ul>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="art-library.html">Art Library (20 Forms)</a></li>
+                        <li><a href="tutorials.html">Drawing Tutorials</a></li>
+                        <li><a href="animations.html">Animated Stories</a></li>
+                        <li><a href="map.html">Interactive Map</a></li>
+                    <li><a href="sdg-initiatives.html">SDG & Govt Initiatives</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Artisan Network</h4>
+                    <ul>
+                        <li><a href="artist.html">Fair-Trade Marketplace</a></li>
+                        <li><a href="artist.html">Meet Master Artists</a></li>
+                        <li><a href="artist.html">Sell Your Art</a></li>
+                        <li><a href="symbols.html">Indigenous Symbol Library</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>National Affiliations</h4>
+                    <div class="quick-links-grid">
+                        <a href="https://culture.gov.in/" target="_blank" class="quick-link-item">
+                            <div class="link-logo ministry-logo">🏛️</div>
+                            <span>Ministry of Culture</span>
+                        </a>
+                        <a href="https://www.unesco.org/en/culture" target="_blank" class="quick-link-item">
+                            <div class="link-logo unesco-logo">🌍</div>
+                            <span>UNESCO Living Heritage</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024–2026 From Canvas To Classroom. All rights reserved. | Avishkar Research Initiative</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/map.js"></script>
+    <script src="js/exhibition-audio-zoom.js"></script>
+</body>
+</html>
